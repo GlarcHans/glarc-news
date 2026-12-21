@@ -1,0 +1,74 @@
+<!-- GLARC News: Seite /news (Squarespace Code-Block). Daten: GitHub glarc-news/news.json -->
+<div class="glarc-news" id="glarc-news" lang="de">
+<style>
+.glarc-news{background:#F5F6FA;padding:0 0 64px 0;}
+.glarc-news .gn-hero{background:#1B3F6E;padding:56px 5% 48px;}
+.glarc-news .eyebrow{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:14px;}
+.glarc-news h1{font-family:Georgia,serif;font-size:clamp(28px,3.4vw,42px);font-weight:700;color:#fff;margin:0 0 14px 0;letter-spacing:-0.5px;line-height:1.15;}
+.glarc-news h1 em{color:#E2A63D;font-style:normal;}
+.glarc-news .gn-lead{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.65;color:rgba(255,255,255,.85);max-width:680px;margin:0;}
+.glarc-news .gn-wrap{max-width:880px;margin:0 auto;padding:32px 5% 0;}
+.glarc-news .gn-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;}
+.glarc-news .gn-chip{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:13px;padding:7px 14px;border-radius:20px;border:1px solid #C9CEDB;background:#fff;color:#1B3F6E;cursor:pointer;}
+.glarc-news .gn-chip.on{background:#1B3F6E;color:#fff;border-color:#1B3F6E;}
+.glarc-news .gn-day{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6B7684;margin:32px 0 12px;}
+.glarc-news article{background:#fff;border-radius:10px;border-left:4px solid #1B3F6E;padding:24px 28px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,.05);scroll-margin-top:110px;}
+.glarc-news article:target{border-left-color:#E2A63D;box-shadow:0 0 0 2px #E2A63D;}
+.glarc-news .gn-meta{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:12px;color:#6B7684;margin-bottom:8px;}
+.glarc-news .gn-cat{color:#C0392B;font-weight:600;}
+.glarc-news h2{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;font-family:Georgia,serif;font-size:21px;font-weight:700;line-height:1.3;color:#1A2633;margin:0 0 12px 0;letter-spacing:0;}
+.glarc-news article p{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.65;color:#2E3A47;margin:0 0 10px 0;}
+.glarc-news .gn-rel{background:#FBF4E6;border-radius:6px;padding:12px 16px;margin:14px 0 12px;}
+.glarc-news .gn-rel strong{display:block;font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#9A6B12;margin-bottom:4px;}
+.glarc-news .gn-rel p{margin:0;font-size:14px;}
+.glarc-news .gn-src{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:13px;color:#6B7684;}
+.glarc-news .gn-src a{color:#1B3F6E;font-weight:600;}
+.glarc-news .gn-note{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:12px;color:#8A94A0;margin-top:36px;line-height:1.5;}
+.glarc-news .gn-empty{font-family:Calibri,'Segoe UI',Arial,sans-serif;color:#6B7684;}
+</style>
+<div class="gn-hero">
+  <div class="eyebrow">GLARC News · täglich aktualisiert</div>
+  <h1>News aus der <em>Arbeitskräftevermittlung</em></h1>
+  <p class="gn-lead">Gesetzesänderungen, Arbeitsmarkt, Fachkräfteeinwanderung und Neues aus den Philippinen: kurz zusammengefasst, mit Einordnung für Arbeitgeber und Link zur Originalquelle. Die neuesten Meldungen stehen oben.</p>
+</div>
+<div class="gn-wrap">
+  <div class="gn-filter" id="gn-filter"></div>
+  <div id="gn-articles"><p class="gn-empty">News werden geladen …</p></div>
+  <p class="gn-note">Die Meldungen sind eigene Zusammenfassungen von GLARC auf Grundlage der jeweils verlinkten Quelle. Sie ersetzen keine Rechtsberatung. Maßgeblich ist der Originaltext der Quelle bzw. der zuständigen Behörde.</p>
+</div>
+</div>
+<script>
+(function(){
+  var FEED='https://raw.githubusercontent.com/GlarcHans/glarc-news/main/news.json';
+  var all=[],cat='Alle';
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmt(d){var p=String(d||'').split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:esc(d);}
+  function safeUrl(u){return /^https?:\/\//i.test(u||'')?u:'#';}
+  function render(){
+    var items=all.filter(function(it){return cat==='Alle'||it.category===cat;});
+    var html='',day='';
+    items.forEach(function(it){
+      if(it.published!==day){day=it.published;html+='<div class="gn-day">'+fmt(day)+'</div>';}
+      html+='<article id="'+esc(it.id)+'">'+
+        '<div class="gn-meta"><span class="gn-cat">'+esc(it.category)+'</span> · '+esc(it.source_name)+(it.source_date?', '+fmt(it.source_date):'')+'</div>'+
+        '<h2>'+esc(it.title)+'</h2>'+
+        (it.summary||[]).map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+
+        (it.relevance?'<div class="gn-rel"><strong>Was bedeutet das für Arbeitgeber?</strong><p>'+esc(it.relevance)+'</p></div>':'')+
+        '<div class="gn-src">Quelle: <a href="'+esc(safeUrl(it.source_url))+'" target="_blank" rel="noopener nofollow">'+esc(it.source_name)+' ↗</a></div>'+
+        '</article>';
+    });
+    document.getElementById('gn-articles').innerHTML=html||'<p class="gn-empty">Keine Meldungen in dieser Kategorie.</p>';
+  }
+  function chips(){
+    var cats=['Alle'];all.forEach(function(it){if(cats.indexOf(it.category)<0)cats.push(it.category);});
+    var f=document.getElementById('gn-filter');
+    f.innerHTML=cats.map(function(c){return '<button type="button" class="gn-chip'+(c===cat?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>';}).join('');
+    f.onclick=function(e){var b=e.target.closest('.gn-chip');if(!b)return;cat=b.getAttribute('data-c');chips();render();};
+  }
+  fetch(FEED+'?t='+Math.floor(Date.now()/3600000),{cache:'no-store'}).then(function(r){return r.json();}).then(function(data){
+    all=(data.items||[]).slice().sort(function(a,b){return (b.published+b.source_date).localeCompare(a.published+a.source_date);});
+    chips();render();
+    if(location.hash){var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(el)setTimeout(function(){el.scrollIntoView({behavior:'smooth'});},300);}
+  }).catch(function(){document.getElementById('gn-articles').innerHTML='<p class="gn-empty">Die News konnten gerade nicht geladen werden. Bitte später erneut versuchen.</p>';});
+})();
+</script>

@@ -1,0 +1,41 @@
+<!-- GLARC News: Headlines auf der Startseite (Squarespace Code-Block). Daten: GitHub glarc-news/news.json -->
+<div class="glarc-newsteaser" id="glarc-newsteaser" lang="de" style="display:none">
+<style>
+.glarc-newsteaser{background:#fff;padding:56px 5%;}
+.glarc-newsteaser .eyebrow{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#C0392B;margin-bottom:10px;}
+.glarc-newsteaser h2{font-family:Georgia,serif;font-size:clamp(24px,2.6vw,34px);font-weight:700;color:#1B3F6E;margin:0 0 28px 0;letter-spacing:-0.5px;}
+.glarc-newsteaser .gn-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;}
+.glarc-newsteaser .gn-card{display:block;border:1px solid #E0E2ED;border-top:4px solid #1B3F6E;border-radius:8px;padding:18px 20px;text-decoration:none;background:#fff;transition:box-shadow .15s,transform .15s;}
+.glarc-newsteaser .gn-card:hover{box-shadow:0 6px 18px rgba(27,63,110,.12);transform:translateY(-2px);}
+.glarc-newsteaser .gn-meta{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:12px;color:#6B7684;margin-bottom:8px;}
+.glarc-newsteaser .gn-cat{color:#C0392B;font-weight:600;}
+.glarc-newsteaser .gn-title{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;font-family:Georgia,serif;font-size:17px;font-weight:700;line-height:1.3;color:#1A2633;margin:0 0 8px 0;}
+.glarc-newsteaser .gn-teaser{font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.55;color:#3A4654;margin:0;}
+.glarc-newsteaser .gn-more{margin-top:28px;}
+.glarc-newsteaser .gn-btn{background:#1B3F6E;color:#fff;font-family:Calibri,'Segoe UI',Arial,sans-serif;font-size:14px;font-weight:600;padding:12px 22px;border-radius:6px;text-decoration:none;display:inline-block;}
+.glarc-newsteaser .gn-btn:hover{background:#12304F;}
+</style>
+<div class="eyebrow">Aktuelles · täglich aktualisiert</div>
+<h2>News aus der Arbeitskräftevermittlung</h2>
+<div class="gn-list" id="gn-list"></div>
+<div class="gn-more"><a class="gn-btn" href="/news">Alle News lesen</a></div>
+</div>
+<script>
+(function(){
+  var FEED='https://raw.githubusercontent.com/GlarcHans/glarc-news/main/news.json';
+  var MAX=6;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmt(d){var p=String(d||'').split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:esc(d);}
+  fetch(FEED+'?t='+Math.floor(Date.now()/3600000),{cache:'no-store'}).then(function(r){return r.json();}).then(function(data){
+    var items=(data.items||[]).slice().sort(function(a,b){return (b.published+b.source_date).localeCompare(a.published+a.source_date);}).slice(0,MAX);
+    if(!items.length)return;
+    document.getElementById('gn-list').innerHTML=items.map(function(it){
+      return '<a class="gn-card" href="/news#'+encodeURIComponent(it.id)+'">'+
+        '<div class="gn-meta">'+fmt(it.published)+' · <span class="gn-cat">'+esc(it.category)+'</span></div>'+
+        '<h3 class="gn-title">'+esc(it.title)+'</h3>'+
+        '<p class="gn-teaser">'+esc(it.teaser)+'</p></a>';
+    }).join('');
+    document.getElementById('glarc-newsteaser').style.display='';
+  }).catch(function(){});
+})();
+</script>
