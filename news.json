@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-21T10:30:00+01:00",
+  "updated": "2026-12-22T06:20:48+01:00",
   "items": [
+    {
+      "id": "2026-12-22-westbalkanregelung-halbierung-vorerst-gestoppt",
+      "published": "2026-12-22",
+      "source_date": "2026-12-17",
+      "category": "Fachkräfteeinwanderung",
+      "title": "Westbalkanregelung: Halbierung zum Jahreswechsel vorerst gestoppt",
+      "teaser": "Der Bundesrat hat die geplante Kürzung von der Tagesordnung genommen. Damit bleibt es zunächst bei 50.000 Zustimmungen pro Jahr.",
+      "summary": [
+        "Die Verordnung, mit der die Bundesregierung das Kontingent der Westbalkanregelung ab 1. Januar 2027 auf 25.000 Zustimmungen halbieren wollte, stand am 18. Dezember nicht mehr zur Abstimmung im Bundesrat. Nach Angaben des Zentralverbands Deutsches Baugewerbe hatten mehrere Länder Bedenken. Bis auf Weiteres gilt also das bisherige Kontingent von 50.000.",
+        "Endgültig vom Tisch ist die Kürzung nicht: Der Verband weist darauf hin, dass die Verordnung jederzeit wieder beraten werden kann, und fordert ihre Rücknahme. Allein am Bau würden bei einer Halbierung nach seiner Schätzung rund 9.000 Arbeitskräfte fehlen."
+      ],
+      "relevance": "Arbeitgeber können für 2027 zunächst weiter mit dem bisherigen Kontingent planen, sollten die Beratungen im neuen Jahr aber verfolgen und sich nicht allein auf diesen Weg verlassen.",
+      "source_name": "Deutsche Handwerks Zeitung",
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/westbalkanregelung-geplante-halbierung-vorerst-gestoppt-388063/"
+    },
+    {
+      "id": "2026-12-22-mindestgehaelter-arbeitsmigration-2027",
+      "published": "2026-12-22",
+      "source_date": "2026-12-08",
+      "category": "Fachkräfteeinwanderung",
+      "title": "Visum 2027: Diese Mindestgehälter gelten für Blaue Karte und Fachkräfte ab 45",
+      "teaser": "Die Gehaltsgrenzen steigen zum Jahreswechsel. Für die Blaue Karte EU sind ab 2027 mindestens 53.100 Euro im Jahr nötig, in Engpassberufen 48.108,60 Euro.",
+      "summary": [
+        "Die Deutsche Botschaft Belgrad hat die Mindestgehälter für die Arbeitsmigration 2027 veröffentlicht. Für die Blaue Karte EU steigt die Grenze von 50.700 auf 53.100 Euro brutto im Jahr. Der niedrigere Wert, der unter anderem für Mangelberufe gilt, liegt bei 48.108,60 Euro statt bisher 45.934,20 Euro.",
+        "Wer beim Zuzug als Fachkraft bereits 45 Jahre oder älter ist, muss in der Regel mindestens 58.410 Euro verdienen, 2026 waren es 55.770 Euro. Für Beschäftigte mit ausgeprägter berufspraktischer Erfahrung nennt die Botschaft 47.790 Euro. Die Werte hängen an der Beitragsbemessungsgrenze der Rentenversicherung, die 2027 auf 106.200 Euro steigt."
+      ],
+      "relevance": "Wer Einstellungen für 2027 vorbereitet, sollte Gehaltsangaben in Verträgen und Visumunterlagen mit den neuen Grenzen abgleichen. Für Fachkräfte unter 45 mit anerkannter Ausbildung gelten diese festen Beträge außerhalb der Blauen Karte in der Regel nicht.",
+      "source_name": "Deutsche Botschaft Belgrad (Auswärtiges Amt)",
+      "source_url": "https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624"
+    },
+    {
+      "id": "2026-12-22-pflegefachassistenz-ausbildung-startet-januar-2027",
+      "published": "2026-12-22",
+      "source_date": "2026-12-18",
+      "category": "Pflege",
+      "title": "Pflegefachassistenz: Bundeseinheitliche Ausbildung startet am 1. Januar 2027",
+      "teaser": "18 Monate in Vollzeit, einheitlich in ganz Deutschland: Die neue Ausbildung löst die bisherigen Regelungen der Länder ab.",
+      "summary": [
+        "Ab dem 1. Januar 2027 gibt es in Deutschland erstmals eine einheitliche Ausbildung zur Pflegefachassistenz. Darauf weist das Bundesfamilienministerium hin. Sie dauert in Vollzeit 18 Monate, kann bei Vorerfahrung in der Pflege deutlich kürzer ausfallen und bereitet auf Einsätze in Krankenhaus, Pflegeheim und ambulanter Pflege vor.",
+        "Voraussetzung ist grundsätzlich ein Hauptschulabschluss. Ohne Abschluss ist der Zugang möglich, wenn eine Pflegeschule eine positive Prognose abgibt. Danach steht der Weg in die dreijährige Ausbildung zur Pflegefachperson offen. Auch die Anerkennung ausländischer Abschlüsse soll leichter werden."
+      ],
+      "relevance": "Pflegeeinrichtungen erhalten ein bundesweit vergleichbares Berufsbild unterhalb der Pflegefachkraft. Das erleichtert die Personalplanung und schafft einen zusätzlichen Einstieg mit Aufstiegsmöglichkeit.",
+      "source_name": "Bundesfamilienministerium (BMBFSFJ)",
+      "source_url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/neue-pflegefachassistenzausbildung-startet-ab-2027-302098"
+    },
+    {
+      "id": "2026-12-22-anerkennung-pflegeassistenz-ausland-2027",
+      "published": "2026-12-22",
+      "source_date": "2026-12-08",
+      "category": "Prozesse",
+      "title": "Ausländische Pflegeassistenz-Abschlüsse: Ab 2027 gelten bundesweit gleiche Regeln",
+      "teaser": "Bisher entschied jedes Land nach eigenen Vorgaben. Künftig regelt ein Bundesgesetz, wie Abschlüsse in der Pflegeassistenz anerkannt werden.",
+      "summary": [
+        "Mit dem Pflegefachassistenzgesetz gelten ab 1. Januar 2027 einheitliche Vorgaben für die Anerkennung ausländischer Pflegeassistenz-Abschlüsse. Fehlende Ausbildungsinhalte können durch Berufserfahrung ausgeglichen werden. Reicht das nicht, führt der Weg für Abschlüsse aus Drittstaaten über eine Kenntnisprüfung oder einen Anpassungslehrgang von höchstens 18 Monaten.",
+        "Wer möchte, kann auf den Vergleich der Ausbildungen verzichten und direkt einen dieser Wege gehen. Hinzu kommen ausreichende Deutschkenntnisse, Zuverlässigkeit und gesundheitliche Eignung. Zuständig bleiben die Länder. Für Anträge nach altem Landesrecht gibt es eine Übergangszeit bis Ende 2028."
+      ],
+      "relevance": "Für Pflegeeinrichtungen wird das Verfahren zwischen den Bundesländern besser vergleichbar. Vor dem Antrag lohnt die Klärung mit der zuständigen Landesbehörde, ob neues Recht oder Übergangsrecht günstiger ist.",
+      "source_name": "pflege-deutschland.de",
+      "source_url": "https://www.pflege-deutschland.de/news/pflegeberufe/anerkennung-pflegefachassistenz-ab-2027"
+    },
     {
       "id": "2026-12-21-philippinen-schliesst-sprachschulen-illegale-anwerbung",
       "published": "2026-12-21",
