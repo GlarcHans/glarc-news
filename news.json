@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-22T06:20:48+01:00",
+  "updated": "2026-12-23T06:23:10+01:00",
   "items": [
+    {
+      "id": "2026-12-23-bmas-aenderungen-2027-zeitarbeit-kurzarbeit-probearbeit",
+      "published": "2026-12-23",
+      "source_date": "2026-12-21",
+      "category": "Gesetze",
+      "title": "BMAS-Überblick 2027: Zeitarbeit digital, Probearbeit und neue Sachbezugswerte",
+      "teaser": "Kurzarbeitergeld gibt es wieder höchstens zwölf Monate, Anträge zur Zeitarbeit laufen elektronisch. Auch die Werte für Kost und Unterkunft steigen.",
+      "summary": [
+        "Das Bundesarbeitsministerium hat zusammengestellt, was sich 2027 ändert. Ab 1. Januar gilt beim Kurzarbeitergeld wieder die gesetzliche Bezugsdauer von zwölf Monaten. Erlaubnisanträge und Anzeigen zur Arbeitnehmerüberlassung gehen elektronisch über das Fachportal der Bundesagentur für Arbeit; schriftlich ist das noch bis Ende 2027 möglich.",
+        "Der Sachbezugswert für Unterkunft steigt von 285 auf 289 Euro im Monat, der für Verpflegung auf 355 Euro. Ab 1. März können Beschäftigte bis zu sechs Wochen bei einem möglichen neuen Arbeitgeber probearbeiten, während ihr bisheriges Arbeitsverhältnis weiterläuft. Voraussichtlich ab Januar verlängert sich außerdem die Frist für Ansprüche wegen Diskriminierung am Arbeitsplatz von zwei auf vier Monate."
+      ],
+      "relevance": "Betriebe, die internationalen Beschäftigten Unterkunft oder Mahlzeiten stellen, sollten die neuen Sachbezugswerte ab Januar in der Lohnabrechnung berücksichtigen.",
+      "source_name": "Bundesministerium für Arbeit und Soziales",
+      "source_url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html"
+    },
+    {
+      "id": "2026-12-23-pflegereform-erste-stufe-bundesrat",
+      "published": "2026-12-23",
+      "source_date": "2026-12-18",
+      "category": "Pflege",
+      "title": "Pflegereform: Bundesrat billigt erste Stufe, Start überwiegend zum 1. Januar 2027",
+      "teaser": "Die Reform soll die Pflegeversicherung finanziell stabilisieren. Beiträge und Leistungen ändern sich, die Länder warnen vor steigenden Pflegekosten.",
+      "summary": [
+        "Der Bundesrat hat am 18. Dezember die erste Stufe der Pflegereform gebilligt. Der größte Teil gilt ab 1. Januar 2027. Hintergrund ist, dass die Zahl der Pflegebedürftigen stärker gewachsen ist als erwartet und die Ausgaben der Pflegeversicherung die Einnahmen übersteigen.",
+        "Kinderlose zahlen künftig 4,5 Prozent und damit 0,3 Punkte mehr. Die Beitragsbemessungsgrenze steigt um 300 Euro auf 6.375 Euro im Monat. Das Budget für die Verhinderungspflege sinkt von bis zu 3.539 Euro auf 1.100 bis 3.000 Euro im Jahr, je nach Pflegegrad. In einer Entschließung kritisieren die Länder, dass Lasten auf Sozialhilfe, Länder und Kommunen verlagert werden."
+      ],
+      "relevance": "Arbeitgeber aller Branchen müssen die neuen Beitragswerte ab Januar in der Lohnabrechnung umsetzen. Bei kinderlosen Beschäftigten, auch aus dem Ausland, fällt das Nettogehalt dadurch etwas niedriger aus.",
+      "source_name": "Bundesrat",
+      "source_url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/50.html"
+    },
+    {
+      "id": "2026-12-23-dmw-schwerpunkte-2027-illegale-anwerbung",
+      "published": "2026-12-23",
+      "source_date": "2026-12-17",
+      "category": "Philippinen",
+      "title": "Philippinen: DMW will 2027 stärker gegen illegale Anwerbung vorgehen",
+      "teaser": "Minister Cacdac hat neun Schwerpunkte für 2027 vorgestellt. Im Mittelpunkt stehen der Schutz der Arbeitskräfte und eine besser organisierte Behörde.",
+      "summary": [
+        "Das philippinische Migrationsministerium DMW hat seine Ziele für 2027 festgelegt. Minister Hans Leo Cacdac stellte bei einer Planungstagung am 15. und 16. Dezember in Quezon City neun Schwerpunkte vor. Dazu gehören ein schärferes Vorgehen gegen illegale Anwerbung und Menschenhandel sowie mehr Angebote für Rückkehrer.",
+        "Die Behörde will außerdem ihre Programme verpflichtend überprüfen, Finanzen strenger kontrollieren und ein Qualitätsmanagement einführen. Von 2026 bis 2028 führen die Philippinen den Vorsitz im Abu-Dhabi-Dialog und wollen dort unter anderem über faire Anwerbung und Qualifizierung sprechen. Konkrete neue Vorgaben für Arbeitgeber in Deutschland nennt der Bericht nicht."
+      ],
+      "relevance": "Wer Fachkräfte von den Philippinen einstellt, sollte weiter mit genauer Prüfung rechnen und Verträge, Kosten und beteiligte Agenturen lückenlos dokumentieren.",
+      "source_name": "The Global Filipino Magazine",
+      "source_url": "https://theglobalfilipinomagazine.com/stronger-ofw-protection-digital-services-among-dmws-plans-for-2027/"
+    },
     {
       "id": "2026-12-22-westbalkanregelung-halbierung-vorerst-gestoppt",
       "published": "2026-12-22",
