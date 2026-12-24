@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-23T06:23:10+01:00",
+  "updated": "2026-12-24T06:24:14+01:00",
   "items": [
+    {
+      "id": "2026-12-24-job-to-job-erprobung-regeln",
+      "published": "2026-12-24",
+      "source_date": "2026-12-21",
+      "category": "Gesetze",
+      "title": "Job-to-Job-Erprobung ab März 2027: So läuft das Probearbeiten ohne Kündigung",
+      "teaser": "Beschäftigte können bis zu sechs Wochen in einem anderen Betrieb arbeiten. Den Antrag stellt der bisherige Arbeitgeber, er zahlt auch den Lohn weiter.",
+      "summary": [
+        "Bundestag und Bundesrat haben die Job-to-Job-Erprobung beschlossen, nun sind die Einzelheiten bekannt. Nach Angaben der Bundesagentur für Arbeit gilt sie ab 1. März 2027 und steht Betrieben jeder Größe offen. Die Teilnahme ist freiwillig, dauert höchstens sechs Wochen und ist pro Person und Unternehmen nur einmal möglich.",
+        "Der bisherige Arbeitgeber zahlt das Entgelt weiter und beantragt die Erprobung elektronisch bei der Bundesagentur. Das Portal dafür wird noch eingerichtet. Der aufnehmende Betrieb zahlt keinen Lohn, und es entsteht dort auch kein Arbeitsverhältnis. Gibt es Betriebsräte, müssen sie in beiden Unternehmen informiert werden."
+      ],
+      "relevance": "Betriebe können Personal aus anderen Unternehmen kennenlernen, bevor sie einstellen. Bei Beschäftigten aus Drittstaaten sollte vorher geklärt werden, ob der Aufenthaltstitel den Einsatz in einem anderen Betrieb zulässt.",
+      "source_name": "Deutsche Handwerks Zeitung",
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/job-to-job-erprobung-neue-form-der-probearbeit-kommt-388155/"
+    },
+    {
+      "id": "2026-12-24-eu-quality-jobs-act-lohnhaftung",
+      "published": "2026-12-24",
+      "source_date": "2026-12-22",
+      "category": "Gesetze",
+      "title": "EU-Entwurf: Auftraggeber könnten für Löhne bei Subunternehmern haften",
+      "teaser": "Die EU-Kommission hat den Quality Jobs Act vorgeschlagen. Es ist ein Entwurf, in Kraft treten dürfte er frühestens Ende 2027, eher 2028.",
+      "summary": [
+        "Kurz vor Weihnachten hat die EU-Kommission den Entwurf einer Richtlinie zu Arbeitsbedingungen vorgelegt, den Quality Jobs Act. Beschäftigte eines Subunternehmens könnten danach unter bestimmten Umständen ausstehenden Lohn bei dem Unternehmen einfordern, das ihren Arbeitgeber beauftragt hat.",
+        "Weitere Themen sind der Einsatz von künstlicher Intelligenz, ein Recht auf Nichterreichbarkeit und der Arbeits- und Gesundheitsschutz. Offen ist, wie sich die Vorgaben zur bestehenden Auftraggeberhaftung in Deutschland verhalten. Jetzt beraten Rat und Europäisches Parlament. Als Ziel galt ein Inkrafttreten Ende 2027, wahrscheinlicher ist laut Bericht 2028."
+      ],
+      "relevance": "Aktuell besteht kein Handlungsbedarf. Wer Aufträge an Subunternehmen vergibt, sollte das Verfahren beobachten und schon heute auf eine korrekte Entlohnung in der Kette achten.",
+      "source_name": "Deutsche Handwerks Zeitung",
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/lohnhaftung-und-meldepflichten-was-die-eu-fuers-handwerk-plant-388228/"
+    },
+    {
+      "id": "2026-12-24-handwerk-branchenmindestloehne-2027",
+      "published": "2026-12-24",
+      "source_date": "2026-12-22",
+      "category": "Gesetze",
+      "title": "Handwerk: Höhere Branchenmindestlöhne für Elektro, Dach und Gerüstbau ab Januar",
+      "teaser": "Im Elektrohandwerk gelten ab 1. Januar 2027 mindestens 15,49 Euro pro Stunde, für gelernte Kräfte im Dachdeckerhandwerk 17,10 Euro.",
+      "summary": [
+        "In mehreren Handwerksbranchen steigen zum 1. Januar 2027 die Mindestlöhne. Im Elektrohandwerk sind es dann 15,49 statt 14,93 Euro pro Stunde, 2028 folgt eine weitere Stufe auf 16,10 Euro.",
+        "Im Dachdeckerhandwerk erhalten gelernte Beschäftigte mindestens 17,10 Euro, bisher waren es 16,60 Euro. Für Ungelernte bleibt es dort bis Ende 2028 bei 14,96 Euro. Im Gerüstbau steigt der Mindestlohn für Gelernte auf 14,90 Euro. Die Stufen ergeben sich aus laufenden Tarifverträgen und liegen über dem gesetzlichen Mindestlohn von 14,60 Euro."
+      ],
+      "relevance": "Für internationale Beschäftigte gelten dieselben Lohnuntergrenzen. Betriebe sollten laufende Verträge und Stellenangebote für Visumverfahren vor dem Jahreswechsel prüfen.",
+      "source_name": "Deutsche Handwerks Zeitung",
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/"
+    },
+    {
+      "id": "2026-12-24-gastronomie-umsatz-bis-oktober",
+      "published": "2026-12-24",
+      "source_date": "2026-12-18",
+      "category": "Gastronomie",
+      "title": "Restaurants verlieren bis Oktober real rund 5,3 Prozent Umsatz",
+      "teaser": "Nominal nehmen die Betriebe mehr ein, nach Abzug der Preissteigerungen bleibt ein Minus. Hotels stehen etwas besser da als Restaurants.",
+      "summary": [
+        "Restaurants, Gaststätten, Imbisse und Cafés haben von Januar bis Oktober 2026 real rund 5,3 Prozent weniger umgesetzt als im Vorjahreszeitraum. Nominal stiegen die Einnahmen um etwa 4,2 Prozent. In allen zehn Monaten lag der reale Umsatz unter dem Vorjahr, am deutlichsten im Juni mit minus 7,9 Prozent.",
+        "Im gesamten Gastgewerbe betrug das reale Minus rund 3,2 Prozent, in der Beherbergung rund 1,4 Prozent. Verglichen mit 2019 liegt die Branche nach Angaben des DEHOGA real 20,2 Prozent niedriger. Zur Beschäftigung macht der Bericht keine Angaben."
+      ],
+      "relevance": "Bei knappen Margen lohnt es sich, Personalbedarf und Kosten für die Saison 2027 früh zu planen. Die Einstellung von Fachkräften aus dem Ausland braucht mehrere Monate Vorlauf.",
+      "source_name": "Tageskarte",
+      "source_url": "https://www.tageskarte.io/detail/deutschlands-restaurants-verlieren-bis-oktober-2026-real-rund-53-prozent-umsatz.html"
+    },
     {
       "id": "2026-12-23-bmas-aenderungen-2027-zeitarbeit-kurzarbeit-probearbeit",
       "published": "2026-12-23",
