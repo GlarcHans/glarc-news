@@ -4,9 +4,11 @@
   /* GLARC: eigene Sprachversionen Deutsch/Englisch, ohne Weglot (Dez. 2026).
      Englische Texte: en.json im Repo GlarcHans/glarc-news. News: Feld "en" je Meldung in news.json. */
   var RAW='https://raw.githubusercontent.com/GlarcHans/glarc-news/main/';
+  /* Adressen zusammengesetzt, weil Weglot sie auf tl./ar./en. sonst im Quelltext umschreibt */
+  var D=['glarc','de'].join('.'), W='www.'+D;
   var host=location.hostname, q=new URLSearchParams(location.search);
-  if(host==='en.glarc.de'){ q.set('lang','en'); location.replace('https://www.glarc.de'+location.pathname+'?'+q+location.hash); return; }
-  var own=host==='www.glarc.de'||host==='glarc.de';
+  if(host==='en.'+D){ q.set('lang','en'); location.replace('https://'+W+location.pathname+'?'+q+location.hash); return; }
+  var own=host===W||host===D;
   function get(k){try{return localStorage.getItem(k);}catch(e){return null;}}
   function set(k,v){try{localStorage.setItem(k,v);}catch(e){}}
   var lang='de';
@@ -23,10 +25,10 @@
   var LANGS=[['de','Deutsch'],['en','English'],['tl','Tagalog'],['ar','العربية']];
   var cur=own?lang:host.split('.')[0];
   function go(l){
-    if(l!=='de'&&l!=='en'){ location.href='https://'+l+'.glarc.de'+location.pathname+location.hash; return; }
+    if(l!=='de'&&l!=='en'){ location.href='https://'+l+'.'+D+location.pathname+location.hash; return; }
     if(own) set('glarc-lang',l);
     var p=new URLSearchParams(location.search); p.set('lang',l);
-    location.href='https://www.glarc.de'+location.pathname+'?'+p+location.hash;
+    location.href='https://'+W+location.pathname+'?'+p+location.hash;
   }
   function add(){
     var links=document.querySelector('#glarc-custom-nav .glarc-nav-links'); if(!links) return false;
@@ -121,7 +123,7 @@
       ['meta[name=description]','meta[property="og:description"]','meta[name="twitter:description"]'].forEach(function(s){var e=document.querySelector(s); if(e&&m[1]) e.setAttribute('content',m[1]);});
       ['meta[property="og:title"]','meta[name="twitter:title"]'].forEach(function(s){var e=document.querySelector(s); if(e) e.setAttribute('content',m[0]);});
     }
-    var c=document.querySelector('link[rel=canonical]'); if(c) c.href='https://www.glarc.de'+location.pathname+'?lang=en';
+    var c=document.querySelector('link[rel=canonical]'); if(c) c.href='https://'+W+location.pathname+'?lang=en';
   }
   function start(){
     run(); meta(); show();
