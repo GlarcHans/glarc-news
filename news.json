@@ -14,7 +14,16 @@
       ],
       "relevance": "Betriebe in Bayern sollten neue Anträge im beschleunigten Verfahren ab Januar direkt an die ZSEF richten. Das betrifft nun auch Berufe außerhalb des Gesundheitswesens, etwa Gastronomie und Handwerk.",
       "source_name": "Nordbayern (dpa)",
-      "source_url": "https://www.nordbayern.de/bayern/herrmann-fachkrafte-aus-dem-ausland-unverzichtbar-1.15398708"
+      "source_url": "https://www.nordbayern.de/bayern/herrmann-fachkrafte-aus-dem-ausland-unverzichtbar-1.15398708",
+      "en": {
+        "title": "Bavaria: from January 2027, only one office for the fast-track procedure for skilled workers",
+        "teaser": "For the fast-track procedure, employers in Bavaria will now only deal with the central office in Nuremberg. They can no longer choose the local immigration office.",
+        "summary": [
+          "From 1 January 2027, Bavaria is concentrating the fast-track procedure for skilled workers at the Central Office for the Immigration of Skilled Workers (ZSEF). It is part of the Government of Middle Franconia and is based in Nuremberg. Until now, companies could usually also choose their local immigration office, but around 80 percent already opted for the ZSEF.",
+          "The office has been solely responsible for qualified nurses since July 2023 and for other healthcare professions since July 2025. According to the interior minister, procedures there have become much shorter. From its start in December 2020 to November 2026, the ZSEF issued more than 11,000 advance approvals for skilled workers from non-EU countries."
+        ],
+        "relevance": "From January, companies in Bavaria should send new fast-track applications directly to the ZSEF. This now also applies to occupations outside healthcare, such as hospitality and the skilled trades."
+      }
     },
     {
       "id": "2026-12-25-hessen-anerkennung-drei-monate",
@@ -29,7 +38,16 @@
       ],
       "relevance": "Die Frist hängt an den vorgelegten Unterlagen, vollständige Anträge zahlen sich also aus. Ob die Regel für den jeweiligen Beruf gilt, sollten Betriebe vorab bei der Anerkennungsstelle klären.",
       "source_name": "Osthessen|News",
-      "source_url": "https://osthessen-news.de/n11804754/hessen-streicht-168-vorschriften-was-sich-andern-soll.html"
+      "source_url": "https://osthessen-news.de/n11804754/hessen-streicht-168-vorschriften-was-sich-andern-soll.html",
+      "en": {
+        "title": "Hesse: professional recognition deemed granted after three months without a decision",
+        "teaser": "The state parliament has passed the second Act to reduce bureaucracy. If the authority does not decide in time, a foreign qualification is in principle deemed recognised.",
+        "summary": [
+          "In December, the state parliament of Hesse passed the second Act to reduce bureaucracy with the votes of the CDU and SPD. It takes effect on 1 January 2027 and removes or simplifies 168 provisions in 70 laws.",
+          "One deadline is particularly important for recruiting skilled workers: once the documents needed to assess a foreign professional qualification have been submitted, the responsible office has three months. If no decision is made by then, recognition is in principle deemed granted. The report does not say which occupations are covered."
+        ],
+        "relevance": "The deadline depends on the documents submitted, so complete applications pay off. Companies should check with the recognition office in advance whether the rule applies to the occupation in question."
+      }
     },
     {
       "id": "2026-12-25-hessen-fast-lane-landesweit",
@@ -44,7 +62,16 @@
       ],
       "relevance": "Hessische Betriebe können zwischen zentraler Stelle und örtlicher Ausländerbehörde wählen und sollten das vor dem Antrag entscheiden. Die vier Monate sind ein Richtwert, keine Garantie.",
       "source_name": "Demografieportal",
-      "source_url": "https://demografie-portal.de/laender/hessen/meldungen/261201-fast-lane-fuer-fachkraefte-aus-dem-ausland-ab-sofort-offen"
+      "source_url": "https://demografie-portal.de/laender/hessen/meldungen/261201-fast-lane-fuer-fachkraefte-aus-dem-ausland-ab-sofort-offen",
+      "en": {
+        "title": "Hesse opens its \"Fast Lane\" for skilled workers from abroad statewide",
+        "teaser": "Companies throughout Hesse can now apply for the fast-track procedure centrally in Darmstadt. It should usually take about four months until the visa is issued.",
+        "summary": [
+          "Since 1 December 2026, Hesse's \"Fast Lane\" has been open to all companies in the state. The Central Office for Skilled Immigration at the Darmstadt Regional Council is responsible. A test phase for companies from Frankfurt had been running since October with 65 procedures, mainly in hospitality, construction, and health and care.",
+          "The basis is the fast-track procedure for skilled workers under Section 81a of the Residence Act. The employer signs an agreement with the authority, which then coordinates the Federal Employment Agency, the recognition office and the diplomatic mission. The procedure costs €411. The 31 municipal immigration offices remain available as an alternative, but once the agreement has been signed, only the chosen authority is responsible."
+        ],
+        "relevance": "Companies in Hesse can choose between the central office and the local immigration office and should decide before applying. The four months are a guide, not a guarantee."
+      }
     },
     {
       "id": "2026-12-25-bayern-gastgewerbe-tarif",
@@ -59,7 +86,16 @@
       ],
       "relevance": "Wer Köche, Servicekräfte oder Azubis aus dem Ausland für Bayern einstellt, sollte Gehaltsangaben in Arbeitsverträgen und Visumunterlagen mit den neuen Tarifwerten abgleichen.",
       "source_name": "DEHOGA Bayern",
-      "source_url": "https://www.dehoga-bayern.de/aktuelles/presse/pressemitteilungen/pressedetail/article/tarifeinigung-im-bayerischen-gastgewerbe-kosten-und-planungssicherheit-bis-ende-2028/"
+      "source_url": "https://www.dehoga-bayern.de/aktuelles/presse/pressemitteilungen/pressedetail/article/tarifeinigung-im-bayerischen-gastgewerbe-kosten-und-planungssicherheit-bis-ende-2028/",
+      "en": {
+        "title": "Hospitality in Bavaria: collectively agreed pay rises in two steps of 3.1 percent each",
+        "teaser": "DEHOGA Bayern and the NGG union have reached an agreement: the first increase applies from 1 December 2026, the second follows a year later. Trainees also receive more.",
+        "summary": [
+          "In the third round of negotiations, DEHOGA Bayern and the NGG union agreed a new collective pay agreement for the Bavarian hospitality industry. Pay rises by 3.1 percent on 1 December 2026 and by another 3.1 percent on 1 December 2027. The agreement runs for 26 months, from September 2026 to the end of October 2028.",
+          "Training allowances will rise to the same extent. Trainees also receive a mobility bonus if they present a valid discounted Deutschlandticket. The association points to high energy and food costs and sees the long term of the agreement as a basis for planning."
+        ],
+        "relevance": "Anyone hiring cooks, service staff or trainees from abroad for Bavaria should check the salary details in employment contracts and visa documents against the new collectively agreed rates."
+      }
     },
     {
       "id": "2026-12-24-job-to-job-erprobung-regeln",
@@ -74,7 +110,16 @@
       ],
       "relevance": "Betriebe können Personal aus anderen Unternehmen kennenlernen, bevor sie einstellen. Bei Beschäftigten aus Drittstaaten sollte vorher geklärt werden, ob der Aufenthaltstitel den Einsatz in einem anderen Betrieb zulässt.",
       "source_name": "Deutsche Handwerks Zeitung",
-      "source_url": "https://www.deutsche-handwerks-zeitung.de/job-to-job-erprobung-neue-form-der-probearbeit-kommt-388155/"
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/job-to-job-erprobung-neue-form-der-probearbeit-kommt-388155/",
+      "en": {
+        "title": "Job-to-job trial from March 2027: how trial work without resigning works",
+        "teaser": "Employees can work in another company for up to six weeks. The current employer submits the application and also continues to pay the wages.",
+        "summary": [
+          "The Bundestag and Bundesrat have approved the job-to-job trial, and the details are now known. According to the Federal Employment Agency, it applies from 1 March 2027 and is open to companies of any size. Participation is voluntary, lasts no more than six weeks and is only possible once per person and company.",
+          "The current employer continues to pay the wages and applies for the trial electronically to the Federal Employment Agency. The portal for this is still being set up. The host company pays no wages, and no employment relationship is created there. If there are works councils, they must be informed in both companies."
+        ],
+        "relevance": "Companies can get to know staff from other companies before hiring them. For employees from non-EU countries, it should be clarified beforehand whether their residence permit allows them to work in another company."
+      }
     },
     {
       "id": "2026-12-24-eu-quality-jobs-act-lohnhaftung",
@@ -89,7 +134,16 @@
       ],
       "relevance": "Aktuell besteht kein Handlungsbedarf. Wer Aufträge an Subunternehmen vergibt, sollte das Verfahren beobachten und schon heute auf eine korrekte Entlohnung in der Kette achten.",
       "source_name": "Deutsche Handwerks Zeitung",
-      "source_url": "https://www.deutsche-handwerks-zeitung.de/lohnhaftung-und-meldepflichten-was-die-eu-fuers-handwerk-plant-388228/"
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/lohnhaftung-und-meldepflichten-was-die-eu-fuers-handwerk-plant-388228/",
+      "en": {
+        "title": "EU draft: clients could be liable for wages at subcontractors",
+        "teaser": "The European Commission has proposed the Quality Jobs Act. It is a draft and is unlikely to take effect before the end of 2027, more probably in 2028.",
+        "summary": [
+          "Shortly before Christmas, the European Commission presented the draft of a directive on working conditions, the Quality Jobs Act. Under certain circumstances, employees of a subcontractor could then claim outstanding wages from the company that commissioned their employer.",
+          "Other topics are the use of artificial intelligence, a right to disconnect, and occupational health and safety. It is unclear how the rules relate to the existing client liability in Germany. The Council and the European Parliament will now discuss the draft. The aim was for it to take effect at the end of 2027; according to the report, 2028 is more likely."
+        ],
+        "relevance": "There is currently no need for action. Anyone who awards contracts to subcontractors should follow the process and already make sure that wages are paid correctly throughout the chain."
+      }
     },
     {
       "id": "2026-12-24-handwerk-branchenmindestloehne-2027",
@@ -104,7 +158,16 @@
       ],
       "relevance": "Für internationale Beschäftigte gelten dieselben Lohnuntergrenzen. Betriebe sollten laufende Verträge und Stellenangebote für Visumverfahren vor dem Jahreswechsel prüfen.",
       "source_name": "Deutsche Handwerks Zeitung",
-      "source_url": "https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/"
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/aenderungen-2027-neue-gesetze-und-pflichten-im-ueberblick-386549/",
+      "en": {
+        "title": "Skilled trades: higher sector minimum wages for electrical, roofing and scaffolding from January",
+        "teaser": "From 1 January 2027, the minimum in the electrical trade is €15.49 per hour, and €17.10 for skilled workers in roofing.",
+        "summary": [
+          "Minimum wages rise in several skilled trades on 1 January 2027. In the electrical trade, the rate will be €15.49 per hour instead of €14.93, followed by a further step to €16.10 in 2028.",
+          "In roofing, skilled employees receive at least €17.10, up from €16.60. For unskilled workers, the rate there stays at €14.96 until the end of 2028. In scaffolding, the minimum wage for skilled workers rises to €14.90. The steps result from current collective agreements and are above the statutory minimum wage of €14.60."
+        ],
+        "relevance": "The same wage floors apply to international employees. Companies should check current contracts and job offers for visa procedures before the turn of the year."
+      }
     },
     {
       "id": "2026-12-24-gastronomie-umsatz-bis-oktober",
@@ -119,7 +182,16 @@
       ],
       "relevance": "Bei knappen Margen lohnt es sich, Personalbedarf und Kosten für die Saison 2027 früh zu planen. Die Einstellung von Fachkräften aus dem Ausland braucht mehrere Monate Vorlauf.",
       "source_name": "Tageskarte",
-      "source_url": "https://www.tageskarte.io/detail/deutschlands-restaurants-verlieren-bis-oktober-2026-real-rund-53-prozent-umsatz.html"
+      "source_url": "https://www.tageskarte.io/detail/deutschlands-restaurants-verlieren-bis-oktober-2026-real-rund-53-prozent-umsatz.html",
+      "en": {
+        "title": "Restaurants lose around 5.3 percent of real turnover by October",
+        "teaser": "In nominal terms, businesses are taking in more, but after price increases a loss remains. Hotels are doing slightly better than restaurants.",
+        "summary": [
+          "From January to October 2026, the real turnover of restaurants, pubs, snack bars and cafés was around 5.3 percent lower than in the same period of the previous year. In nominal terms, income rose by about 4.2 percent. Real turnover was below the previous year in all ten months, most clearly in June at minus 7.9 percent.",
+          "In the hospitality industry as a whole, the real decline was around 3.2 percent, and in accommodation around 1.4 percent. According to DEHOGA, the industry is 20.2 percent below 2019 in real terms. The report gives no information on employment."
+        ],
+        "relevance": "When margins are tight, it is worth planning staffing needs and costs for the 2027 season early. Hiring skilled workers from abroad needs several months of lead time."
+      }
     },
     {
       "id": "2026-12-23-bmas-aenderungen-2027-zeitarbeit-kurzarbeit-probearbeit",
@@ -134,7 +206,16 @@
       ],
       "relevance": "Betriebe, die internationalen Beschäftigten Unterkunft oder Mahlzeiten stellen, sollten die neuen Sachbezugswerte ab Januar in der Lohnabrechnung berücksichtigen.",
       "source_name": "Bundesministerium für Arbeit und Soziales",
-      "source_url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html"
+      "source_url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/das-aendert-sich-im-neuen-jahr.html",
+      "en": {
+        "title": "Labour Ministry overview for 2027: digital temporary work, trial work and new benefit-in-kind values",
+        "teaser": "Short-time work benefit is again limited to twelve months, and applications for temporary agency work are submitted electronically. The values for board and lodging also rise.",
+        "summary": [
+          "The Federal Ministry of Labour has compiled what changes in 2027. From 1 January, the statutory maximum period of twelve months applies again to short-time work benefit. Licence applications and notifications for temporary agency work go electronically through the Federal Employment Agency's portal; submitting them in writing is still possible until the end of 2027.",
+          "The benefit-in-kind value for accommodation rises from €285 to €289 per month, and the value for meals to €355. From 1 March, employees can do trial work for up to six weeks with a possible new employer while their current employment continues. In addition, the deadline for claims due to discrimination at work is expected to be extended from two to four months from January."
+        ],
+        "relevance": "Companies that provide international employees with accommodation or meals should use the new benefit-in-kind values in payroll from January."
+      }
     },
     {
       "id": "2026-12-23-pflegereform-erste-stufe-bundesrat",
@@ -149,7 +230,16 @@
       ],
       "relevance": "Arbeitgeber aller Branchen müssen die neuen Beitragswerte ab Januar in der Lohnabrechnung umsetzen. Bei kinderlosen Beschäftigten, auch aus dem Ausland, fällt das Nettogehalt dadurch etwas niedriger aus.",
       "source_name": "Bundesrat",
-      "source_url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/50.html"
+      "source_url": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/50.html",
+      "en": {
+        "title": "Care reform: Bundesrat approves first stage, most of it to start on 1 January 2027",
+        "teaser": "The reform is intended to stabilise the finances of long-term care insurance. Contributions and benefits will change, and the federal states warn of rising care costs.",
+        "summary": [
+          "On 18 December, the Bundesrat approved the first stage of the care reform. Most of it applies from 1 January 2027. The background is that the number of people in need of care has grown faster than expected and that long-term care insurance spends more than it takes in.",
+          "People without children will pay 4.5 percent, 0.3 points more than before. The contribution assessment ceiling rises by €300 to €6,375 per month. The budget for respite care falls from up to €3,539 to between €1,100 and €3,000 per year, depending on the care level. In a resolution, the federal states criticise that burdens are being shifted to social assistance, states and municipalities."
+        ],
+        "relevance": "Employers in all sectors must apply the new contribution values in payroll from January. For employees without children, including those from abroad, net pay will be slightly lower as a result."
+      }
     },
     {
       "id": "2026-12-23-dmw-schwerpunkte-2027-illegale-anwerbung",
@@ -164,7 +254,16 @@
       ],
       "relevance": "Wer Fachkräfte von den Philippinen einstellt, sollte weiter mit genauer Prüfung rechnen und Verträge, Kosten und beteiligte Agenturen lückenlos dokumentieren.",
       "source_name": "The Global Filipino Magazine",
-      "source_url": "https://theglobalfilipinomagazine.com/stronger-ofw-protection-digital-services-among-dmws-plans-for-2027/"
+      "source_url": "https://theglobalfilipinomagazine.com/stronger-ofw-protection-digital-services-among-dmws-plans-for-2027/",
+      "en": {
+        "title": "Philippines: DMW plans tougher action against illegal recruitment in 2027",
+        "teaser": "Secretary Cacdac has presented nine priorities for 2027. The focus is on protecting workers and on a better organised authority.",
+        "summary": [
+          "The Philippine Department of Migrant Workers (DMW) has set its goals for 2027. At a planning conference in Quezon City on 15 and 16 December, Secretary Hans Leo Cacdac presented nine priorities. They include tougher action against illegal recruitment and human trafficking, as well as more services for returning workers.",
+          "The authority also wants to make reviews of its programmes mandatory, control finances more strictly and introduce quality management. From 2026 to 2028, the Philippines will chair the Abu Dhabi Dialogue and wants to discuss topics such as fair recruitment and skills training there. The report does not mention any specific new requirements for employers in Germany."
+        ],
+        "relevance": "Anyone hiring skilled workers from the Philippines should continue to expect close checks and fully document contracts, costs and the agencies involved."
+      }
     },
     {
       "id": "2026-12-22-westbalkanregelung-halbierung-vorerst-gestoppt",
@@ -179,7 +278,16 @@
       ],
       "relevance": "Arbeitgeber können für 2027 zunächst weiter mit dem bisherigen Kontingent planen, sollten die Beratungen im neuen Jahr aber verfolgen und sich nicht allein auf diesen Weg verlassen.",
       "source_name": "Deutsche Handwerks Zeitung",
-      "source_url": "https://www.deutsche-handwerks-zeitung.de/westbalkanregelung-geplante-halbierung-vorerst-gestoppt-388063/"
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/westbalkanregelung-geplante-halbierung-vorerst-gestoppt-388063/",
+      "en": {
+        "title": "Western Balkans Regulation: cut at the turn of the year stopped for now",
+        "teaser": "The Bundesrat has taken the planned reduction off the agenda. For the time being, the limit remains 50,000 approvals per year.",
+        "summary": [
+          "The ordinance with which the Federal Government wanted to halve the quota of the Western Balkans Regulation to 25,000 approvals from 1 January 2027 was no longer up for a vote in the Bundesrat on 18 December. According to the German Construction Confederation, several federal states had concerns. Until further notice, the current quota of 50,000 therefore applies.",
+          "The cut is not completely off the table: the association points out that the ordinance can be discussed again at any time and calls for it to be withdrawn. It estimates that halving the quota would leave the construction industry alone short of around 9,000 workers."
+        ],
+        "relevance": "For now, employers can continue to plan for 2027 with the current quota, but they should follow the discussions in the new year and not rely on this route alone."
+      }
     },
     {
       "id": "2026-12-22-mindestgehaelter-arbeitsmigration-2027",
@@ -194,7 +302,16 @@
       ],
       "relevance": "Wer Einstellungen für 2027 vorbereitet, sollte Gehaltsangaben in Verträgen und Visumunterlagen mit den neuen Grenzen abgleichen. Für Fachkräfte unter 45 mit anerkannter Ausbildung gelten diese festen Beträge außerhalb der Blauen Karte in der Regel nicht.",
       "source_name": "Deutsche Botschaft Belgrad (Auswärtiges Amt)",
-      "source_url": "https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624"
+      "source_url": "https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624",
+      "en": {
+        "title": "Visa 2027: minimum salaries for the EU Blue Card and skilled workers aged 45 and over",
+        "teaser": "The salary thresholds rise at the turn of the year. From 2027, the EU Blue Card requires at least €53,100 per year, or €48,108.60 in shortage occupations.",
+        "summary": [
+          "The German Embassy in Belgrade has published the minimum salaries for labour migration in 2027. For the EU Blue Card, the threshold rises from €50,700 to €53,100 gross per year. The lower threshold, which applies to shortage occupations among others, is €48,108.60 instead of the previous €45,934.20.",
+          "Anyone who is already 45 or older when moving to Germany as a skilled worker usually has to earn at least €58,410; in 2026 it was €55,770. For employees with extensive practical work experience, the embassy gives a figure of €47,790. The values depend on the contribution assessment ceiling for pension insurance, which rises to €106,200 in 2027."
+        ],
+        "relevance": "Anyone preparing to hire for 2027 should check the salary details in contracts and visa documents against the new thresholds. For skilled workers under 45 with recognised training, these fixed amounts usually do not apply outside the Blue Card."
+      }
     },
     {
       "id": "2026-12-22-pflegefachassistenz-ausbildung-startet-januar-2027",
@@ -209,7 +326,16 @@
       ],
       "relevance": "Pflegeeinrichtungen erhalten ein bundesweit vergleichbares Berufsbild unterhalb der Pflegefachkraft. Das erleichtert die Personalplanung und schafft einen zusätzlichen Einstieg mit Aufstiegsmöglichkeit.",
       "source_name": "Bundesfamilienministerium (BMBFSFJ)",
-      "source_url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/neue-pflegefachassistenzausbildung-startet-ab-2027-302098"
+      "source_url": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/pressemitteilungen/neue-pflegefachassistenzausbildung-startet-ab-2027-302098",
+      "en": {
+        "title": "Nursing assistants: uniform nationwide training starts on 1 January 2027",
+        "teaser": "18 months full time, the same throughout Germany: the new training replaces the previous rules of the federal states.",
+        "summary": [
+          "From 1 January 2027, Germany will have uniform training for nursing assistants for the first time, as the Federal Ministry for Family Affairs points out. It takes 18 months full time, can be much shorter for people with previous care experience, and prepares trainees for work in hospitals, care homes and home care.",
+          "A lower secondary school certificate (Hauptschulabschluss) is generally required. Without a certificate, access is possible if a nursing school gives a positive assessment. After that, the way is open to the three-year training as a nursing professional. Recognition of foreign qualifications should also become easier."
+        ],
+        "relevance": "Care facilities gain an occupation below the level of qualified nurse that is comparable nationwide. This makes staff planning easier and creates an additional way in with opportunities for advancement."
+      }
     },
     {
       "id": "2026-12-22-anerkennung-pflegeassistenz-ausland-2027",
@@ -224,7 +350,16 @@
       ],
       "relevance": "Für Pflegeeinrichtungen wird das Verfahren zwischen den Bundesländern besser vergleichbar. Vor dem Antrag lohnt die Klärung mit der zuständigen Landesbehörde, ob neues Recht oder Übergangsrecht günstiger ist.",
       "source_name": "pflege-deutschland.de",
-      "source_url": "https://www.pflege-deutschland.de/news/pflegeberufe/anerkennung-pflegefachassistenz-ab-2027"
+      "source_url": "https://www.pflege-deutschland.de/news/pflegeberufe/anerkennung-pflegefachassistenz-ab-2027",
+      "en": {
+        "title": "Foreign nursing assistant qualifications: the same rules nationwide from 2027",
+        "teaser": "Until now, each federal state decided according to its own rules. In future, a federal law will govern how nursing assistant qualifications are recognised.",
+        "summary": [
+          "Under the Nursing Assistance Act, uniform rules for the recognition of foreign nursing assistant qualifications apply from 1 January 2027. Missing training content can be compensated for by work experience. If this is not enough, the route for qualifications from non-EU countries is a knowledge test or an adaptation course of no more than 18 months.",
+          "Applicants who wish can waive the comparison of training content and take one of these routes directly. Sufficient German skills, reliability and fitness for the job are also required. The federal states remain responsible. For applications under the old state law, there is a transitional period until the end of 2028."
+        ],
+        "relevance": "For care facilities, the procedure becomes easier to compare between federal states. Before applying, it is worth clarifying with the responsible state authority whether the new law or the transitional law is more favourable."
+      }
     },
     {
       "id": "2026-12-21-philippinen-schliesst-sprachschulen-illegale-anwerbung",
@@ -239,7 +374,16 @@
       ],
       "relevance": "Für Arbeitgeber zeigt der Fall, wie wichtig eine Vermittlung über lizenzierte Partner und eine saubere Abwicklung über DMW und MWO ist. Seriöse Anwerbung verlangt von Fachkräften keine überhöhten Vermittlungsgebühren.",
       "source_name": "astig.ph",
-      "source_url": "https://astig.ph/dmw-intermed-training-centers-closure-germany-recruitment-2026/"
+      "source_url": "https://astig.ph/dmw-intermed-training-centers-closure-germany-recruitment-2026/",
+      "en": {
+        "title": "Philippines closes language and care schools over illegal recruitment for Germany",
+        "teaser": "The Philippine Department of Migrant Workers (DMW) has closed several training centres that offered care and hospitality programmes for Germany in return for high fees.",
+        "summary": [
+          "On 10 December, the Department of Migrant Workers (DMW) under Secretary Hans Leo Cacdac closed a language institute and its affiliated locations in several Philippine cities, including Cagayan de Oro, Baguio, Iloilo and Pasig. In Iloilo, a care training centre that is said to have charged around 215,000 pesos for a nursing assistant programme in Germany was also closed, as was a cooking school.",
+          "The trigger was a complaint in Davao. The department advises applicants to check whether an agency has a valid licence before making any payment."
+        ],
+        "relevance": "For employers, the case shows how important it is to recruit through licensed partners and to follow the correct procedures with the DMW and MWO. Reputable recruitment does not charge skilled workers excessive placement fees."
+      }
     },
     {
       "id": "2026-12-21-mindestlohn-1460-euro-ab-januar-2027",
@@ -254,7 +398,16 @@
       ],
       "relevance": "Auch für Fachkräfte aus dem Ausland gilt der Mindestlohn als absolute Untergrenze. Für Visum und Zustimmung der Bundesagentur zählt zusätzlich, dass das Gehalt dem ortsüblichen Niveau vergleichbarer deutscher Beschäftigter entspricht.",
       "source_name": "IHK Hannover",
-      "source_url": "https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/mindestlohn-steigt-zum-1-januar-2027-auf-14-60-euro-7253232"
+      "source_url": "https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/mindestlohn-steigt-zum-1-januar-2027-auf-14-60-euro-7253232",
+      "en": {
+        "title": "Minimum wage rises to €14.60 on 1 January 2027",
+        "teaser": "The statutory minimum wage rises by just over 5 percent at the turn of the year. Employers should check contracts in the lower wage range now.",
+        "summary": [
+          "On 1 January 2027, the statutory minimum wage rises from €13.90 to €14.60 per hour. The basis is the decision of the Minimum Wage Commission and the Fifth Minimum Wage Adjustment Ordinance. This is an increase of 5.04 percent; the minimum wage has thus risen by almost 14 percent since 2025.",
+          "According to estimates by the Federal Statistical Office, up to 8.3 million jobs are affected. The IHK recommends adjusting pay agreements and employment contracts in good time."
+        ],
+        "relevance": "The minimum wage is also the absolute lower limit for skilled workers from abroad. For the visa and the approval of the Federal Employment Agency, the salary must also correspond to the local level of comparable German employees."
+      }
     },
     {
       "id": "2026-12-21-arbeitsrecht-2027-befristung-minijob",
@@ -269,7 +422,16 @@
       ],
       "relevance": "Arbeitgeber sollten Lohnabrechnung und Ablage zum Jahreswechsel umstellen. Bei Befristungen gilt bis zum Inkrafttreten einer Reform weiterhin das bisherige Recht.",
       "source_name": "anwalt.de",
-      "source_url": "https://www.anwalt.de/rechtstipps/neu-im-arbeitsrecht-2027-laengere-befristungen-hoeherer-mindestlohn-was-gilt-293892.html"
+      "source_url": "https://www.anwalt.de/rechtstipps/neu-im-arbeitsrecht-2027-laengere-befristungen-hoeherer-mindestlohn-was-gilt-293892.html",
+      "en": {
+        "title": "Employment law 2027: what is certain and what is still planned",
+        "teaser": "The mini-job limit rises to €633, and payroll records go digital. Longer fixed-term contracts without an objective reason are only a draft so far.",
+        "summary": [
+          "What is certain for 2027: in addition to the higher minimum wage, the mini-job limit rises from €603 to €633 per month. The transitional period for payroll records on paper also ends on 31 December 2026; from 2027, they must generally be kept electronically.",
+          "A reform of the law on fixed-term contracts is still at the draft stage: fixed-term contracts without an objective reason are to be allowed to last up to four years and be extended up to six times. Text form is to be sufficient for agreeing the fixed term. Changes to sick notes and the implementation of the EU Pay Transparency Directive have been announced but not yet drafted."
+        ],
+        "relevance": "Employers should switch their payroll and filing at the turn of the year. For fixed-term contracts, the current law continues to apply until a reform takes effect."
+      }
     },
     {
       "id": "2026-12-21-work-and-stay-agentur-kritik-normenkontrollrat",
@@ -284,7 +446,16 @@
       ],
       "relevance": "Bis die Agentur kommt, bleiben die bisherigen Wege über Auslandsvertretung, Ausländerbehörde, Anerkennungsstelle und Bundesagentur maßgeblich. Eine gute Vorbereitung der Unterlagen spart weiterhin die meiste Zeit.",
       "source_name": "Dr. Web",
-      "source_url": "https://www.drweb.de/work-and-stay-agentur-nkr-kritik/"
+      "source_url": "https://www.drweb.de/work-and-stay-agentur-nkr-kritik/",
+      "en": {
+        "title": "Work-and-Stay Agency: Regulatory Control Council sees no real simplification",
+        "teaser": "The planned central contact point for foreign skilled workers is to digitalise procedures but does not combine responsibilities. There is still no draft law.",
+        "summary": [
+          "The National Regulatory Control Council criticises the Federal Government's plans for the Work-and-Stay Agency. The agency is to digitalise existing procedures, but responsibilities would remain spread across hundreds of immigration and recognition offices in the federal states and municipalities. This would not make procedures faster or simpler.",
+          "Instead, the council proposes concentrating tasks at the Federal Office for Foreign Affairs and the Federal Employment Agency. Key points have existed since November 2025, but there is no draft law or start date yet. €775 million has been budgeted for 2026 to 2029."
+        ],
+        "relevance": "Until the agency arrives, the current routes via the diplomatic mission, immigration office, recognition office and Federal Employment Agency remain decisive. Good preparation of the documents still saves the most time."
+      }
     },
     {
       "id": "2026-12-21-aenderungen-2027-ausbildungsverguetung-zuschlaege",
@@ -299,7 +470,16 @@
       ],
       "relevance": "Wer Auszubildende aus dem Ausland beschäftigt, muss die neue Mindestvergütung einhalten. Für das Ausbildungsvisum muss die Vergütung außerdem den Lebensunterhalt sichern; die Ausländerbehörde prüft das im Einzelfall.",
       "source_name": "Tageskarte",
-      "source_url": "https://www.tageskarte.io/zahlen/detail/das-aendert-sich-2027-fuer-arbeitgeber-und-arbeitnehmer.html"
+      "source_url": "https://www.tageskarte.io/zahlen/detail/das-aendert-sich-2027-fuer-arbeitgeber-und-arbeitnehmer.html",
+      "en": {
+        "title": "2027: higher minimum training allowance and new contribution ceilings",
+        "teaser": "From 2027, trainees in their first year receive at least €764 per month. Further changes are coming for bonuses and social security contributions.",
+        "summary": [
+          "In 2027, the minimum training allowance rises to €764 in the first, €902 in the second, €1,031 in the third and €1,070 in the fourth year of training.",
+          "Planned, but in part not yet adopted: the hourly wage up to which Sunday and public holiday bonuses remain tax-free is to rise from €50 to €75. The contribution assessment ceilings are expected to rise to €8,850 (pension) and €6,375 (health and long-term care insurance) per month, and the long-term care contribution for people without children to 4.5 percent."
+        ],
+        "relevance": "Anyone employing trainees from abroad must comply with the new minimum allowance. For the training visa, the allowance must also cover living costs; the immigration office checks this in each case."
+      }
     },
     {
       "id": "2026-12-21-arbeitsmarkt-november-2026",
@@ -314,7 +494,16 @@
       ],
       "relevance": "Trotz steigender Arbeitslosigkeit bleiben viele Engpassberufe wie Pflege, Gastronomie, Berufskraftfahrer und Handwerk schwer zu besetzen. Die Zahlen für Dezember veröffentlicht die BA Anfang Januar.",
       "source_name": "Bundesagentur für Arbeit",
-      "source_url": "https://www.arbeitsagentur.de/news/arbeitsmarkt"
+      "source_url": "https://www.arbeitsagentur.de/news/arbeitsmarkt",
+      "en": {
+        "title": "Labour market in November: no upturn despite slight economic recovery",
+        "teaser": "2.94 million people were unemployed in November, 51,000 more than a year ago. Employment has fallen slightly.",
+        "summary": [
+          "According to the Federal Employment Agency, 2,936,000 people were unemployed in November, 19,000 fewer than in October but 51,000 more than a year earlier. The rate was 6.2 percent. Seasonally adjusted, the number rose slightly by 9,000.",
+          "Employment subject to social security contributions was 35.16 million, 61,000 below the previous year. Daniel Terzenbach, member of the agency's executive board, sees no upturn on the labour market despite a slight economic recovery."
+        ],
+        "relevance": "Despite rising unemployment, many shortage occupations such as nursing, hospitality, truck driving and the skilled trades remain hard to fill. The Federal Employment Agency will publish the figures for December in early January."
+      }
     },
     {
       "id": "2026-12-21-westbalkanregelung-halbierung-2027",
@@ -329,7 +518,16 @@
       ],
       "relevance": "Betriebe, die bisher über die Westbalkanregelung eingestellt haben, sollten andere Wege prüfen, etwa Fachkräfte mit anerkannter Ausbildung, Anerkennungspartnerschaften oder Ausbildung, auch mit Kandidatinnen und Kandidaten von den Philippinen.",
       "source_name": "HOGAPAGE",
-      "source_url": "https://www.hogapage.de/nachrichten/politik/branchenpolitik/westbalkanregelung-droht-der-hospitality-ein-engpass/"
+      "source_url": "https://www.hogapage.de/nachrichten/politik/branchenpolitik/westbalkanregelung-droht-der-hospitality-ein-engpass/",
+      "en": {
+        "title": "Western Balkans Regulation: quota to be halved from 2027",
+        "teaser": "From January, only 25,000 approvals per year are to be possible instead of 50,000. The hospitality industry and the Federal Employment Agency warn of shortages.",
+        "summary": [
+          "The Federal Government wants to halve the annual quota of the Western Balkans Regulation from 50,000 to 25,000 approvals from 1 January 2027. The Federal Employment Agency opposes this: in 2025 the quota was already not enough for all applications, and in 2026 it is likely to be exhausted before the end of the year.",
+          "Around 546,000 people from the Western Balkan states are in employment subject to social security contributions in Germany, just over half of them at skilled worker level. The think tank Zukunft der Gastwelt estimates that the hospitality industry would be short of more than 3,000 approvals per year."
+        ],
+        "relevance": "Companies that have hired through the Western Balkans Regulation so far should look at other routes, such as skilled workers with recognised training, recognition partnerships or vocational training, including with candidates from the Philippines."
+      }
     }
   ]
 }
