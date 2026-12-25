@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-24T06:24:14+01:00",
+  "updated": "2026-12-25T06:23:08+01:00",
   "items": [
+    {
+      "id": "2026-12-25-bayern-zsef-allein-zustaendig",
+      "published": "2026-12-25",
+      "source_date": "2026-12-18",
+      "category": "Fachkräfteeinwanderung",
+      "title": "Bayern: Ab Januar 2027 nur noch eine Stelle für das beschleunigte Fachkräfteverfahren",
+      "teaser": "Arbeitgeber in Bayern wenden sich für das beschleunigte Verfahren künftig nur noch an die Zentrale Stelle in Nürnberg. Die Wahl der örtlichen Ausländerbehörde entfällt.",
+      "summary": [
+        "Bayern bündelt das beschleunigte Fachkräfteverfahren zum 1. Januar 2027 bei der Zentralen Stelle für die Einwanderung von Fachkräften (ZSEF). Sie gehört zur Regierung von Mittelfranken und sitzt in Nürnberg. Bislang konnten Betriebe meist auch die Ausländerbehörde vor Ort wählen, rund 80 Prozent entschieden sich aber schon für die ZSEF.",
+        "Für Pflegefachkräfte ist die Stelle bereits seit Juli 2023 allein zuständig, für weitere Gesundheitsberufe seit Juli 2025. Nach Angaben des Innenministers sind die Verfahren dort deutlich kürzer geworden. Seit dem Start im Dezember 2020 hat die ZSEF bis November 2026 mehr als 11.000 Vorabzustimmungen für Fachkräfte aus Drittstaaten erteilt."
+      ],
+      "relevance": "Betriebe in Bayern sollten neue Anträge im beschleunigten Verfahren ab Januar direkt an die ZSEF richten. Das betrifft nun auch Berufe außerhalb des Gesundheitswesens, etwa Gastronomie und Handwerk.",
+      "source_name": "Nordbayern (dpa)",
+      "source_url": "https://www.nordbayern.de/bayern/herrmann-fachkrafte-aus-dem-ausland-unverzichtbar-1.15398708"
+    },
+    {
+      "id": "2026-12-25-hessen-anerkennung-drei-monate",
+      "published": "2026-12-25",
+      "source_date": "2026-12-10",
+      "category": "Gesetze",
+      "title": "Hessen: Berufsanerkennung gilt nach drei Monaten ohne Bescheid als erteilt",
+      "teaser": "Der Landtag hat das zweite Bürokratieabbaugesetz beschlossen. Entscheidet die Behörde nicht rechtzeitig, gilt ein ausländischer Abschluss grundsätzlich als anerkannt.",
+      "summary": [
+        "Der Hessische Landtag hat im Dezember das zweite Bürokratieabbaugesetz mit den Stimmen von CDU und SPD verabschiedet. Es tritt am 1. Januar 2027 in Kraft und streicht oder vereinfacht 168 Vorschriften in 70 Gesetzen.",
+        "Für die Fachkräftegewinnung ist vor allem eine Frist wichtig: Liegen die nötigen Unterlagen für die Prüfung eines ausländischen Berufsabschlusses vor, hat die zuständige Stelle drei Monate Zeit. Ergeht bis dahin keine Entscheidung, gilt die Anerkennung im Grundsatz als erteilt. Welche Berufe im Einzelnen erfasst sind, geht aus dem Bericht nicht hervor."
+      ],
+      "relevance": "Die Frist hängt an den vorgelegten Unterlagen, vollständige Anträge zahlen sich also aus. Ob die Regel für den jeweiligen Beruf gilt, sollten Betriebe vorab bei der Anerkennungsstelle klären.",
+      "source_name": "Osthessen|News",
+      "source_url": "https://osthessen-news.de/n11804754/hessen-streicht-168-vorschriften-was-sich-andern-soll.html"
+    },
+    {
+      "id": "2026-12-25-hessen-fast-lane-landesweit",
+      "published": "2026-12-25",
+      "source_date": "2026-12-01",
+      "category": "Prozesse",
+      "title": "Hessen öffnet „Fast Lane“ für Fachkräfte aus dem Ausland landesweit",
+      "teaser": "Unternehmen in ganz Hessen können das beschleunigte Verfahren jetzt zentral in Darmstadt beantragen. Bis zum Visum sollen in der Regel etwa vier Monate vergehen.",
+      "summary": [
+        "Seit dem 1. Dezember 2026 steht die hessische „Fast Lane“ allen Unternehmen im Land offen. Zuständig ist die Zentrale Stelle für Fachkräfteeinwanderung beim Regierungspräsidium Darmstadt. Zuvor lief seit Oktober eine Testphase für Betriebe aus Frankfurt mit 65 Verfahren, vor allem aus Gastronomie, Bau sowie Gesundheit und Pflege.",
+        "Grundlage ist das beschleunigte Fachkräfteverfahren nach § 81a Aufenthaltsgesetz. Der Arbeitgeber schließt eine Vereinbarung mit der Behörde, die anschließend Bundesagentur, Anerkennungsstelle und Auslandsvertretung koordiniert. Das Verfahren kostet 411 Euro. Die 31 kommunalen Ausländerbehörden bleiben als Alternative erhalten, nach Abschluss der Vereinbarung ist aber nur die gewählte Behörde zuständig."
+      ],
+      "relevance": "Hessische Betriebe können zwischen zentraler Stelle und örtlicher Ausländerbehörde wählen und sollten das vor dem Antrag entscheiden. Die vier Monate sind ein Richtwert, keine Garantie.",
+      "source_name": "Demografieportal",
+      "source_url": "https://demografie-portal.de/laender/hessen/meldungen/261201-fast-lane-fuer-fachkraefte-aus-dem-ausland-ab-sofort-offen"
+    },
+    {
+      "id": "2026-12-25-bayern-gastgewerbe-tarif",
+      "published": "2026-12-25",
+      "source_date": "2026-12-07",
+      "category": "Gastronomie",
+      "title": "Bayerns Gastgewerbe: Tariflöhne steigen in zwei Stufen um je 3,1 Prozent",
+      "teaser": "DEHOGA Bayern und NGG haben sich geeinigt: Die erste Erhöhung gilt seit 1. Dezember 2026, die zweite folgt ein Jahr später. Auch Azubis bekommen mehr.",
+      "summary": [
+        "Der DEHOGA Bayern und die Gewerkschaft NGG haben in der dritten Verhandlungsrunde einen neuen Entgelttarifvertrag für das bayerische Gastgewerbe vereinbart. Die Entgelte steigen zum 1. Dezember 2026 und zum 1. Dezember 2027 um jeweils 3,1 Prozent. Der Vertrag läuft 26 Monate, von September 2026 bis Ende Oktober 2028.",
+        "Die Ausbildungsvergütungen werden im gleichen Rahmen angehoben. Hinzu kommt für Auszubildende eine Mobilitätsprämie, wenn sie ein gültiges vergünstigtes Deutschlandticket vorlegen. Der Verband verweist auf hohe Kosten für Energie und Lebensmittel und wertet die lange Laufzeit als Planungssicherheit."
+      ],
+      "relevance": "Wer Köche, Servicekräfte oder Azubis aus dem Ausland für Bayern einstellt, sollte Gehaltsangaben in Arbeitsverträgen und Visumunterlagen mit den neuen Tarifwerten abgleichen.",
+      "source_name": "DEHOGA Bayern",
+      "source_url": "https://www.dehoga-bayern.de/aktuelles/presse/pressemitteilungen/pressedetail/article/tarifeinigung-im-bayerischen-gastgewerbe-kosten-und-planungssicherheit-bis-ende-2028/"
+    },
     {
       "id": "2026-12-24-job-to-job-erprobung-regeln",
       "published": "2026-12-24",
