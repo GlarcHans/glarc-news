@@ -5,10 +5,10 @@
      Englische Texte: en.json im Repo GlarcHans/glarc-news. News: Feld "en" je Meldung in news.json. */
   var RAW='https://raw.githubusercontent.com/GlarcHans/glarc-news/main/';
   /* Adressen zusammengesetzt, weil Weglot sie auf tl./ar./en. sonst im Quelltext umschreibt */
-  var D=['glarc','de'].join('.'), W='www.'+D;
+  var DOM=['glarc','de'].join('.'), W='www.'+DOM;
   var host=location.hostname, q=new URLSearchParams(location.search);
-  if(host==='en.'+D){ q.set('lang','en'); location.replace('https://'+W+location.pathname+'?'+q+location.hash); return; }
-  var own=host===W||host===D;
+  if(host==='en.'+DOM){ q.set('lang','en'); location.replace('https://'+W+location.pathname+'?'+q+location.hash); return; }
+  var own=host===W||host===DOM;
   function get(k){try{return localStorage.getItem(k);}catch(e){return null;}}
   function set(k,v){try{localStorage.setItem(k,v);}catch(e){}}
   var lang='de';
@@ -25,7 +25,7 @@
   var LANGS=[['de','Deutsch'],['en','English'],['tl','Tagalog'],['ar','العربية']];
   var cur=own?lang:host.split('.')[0];
   function go(l){
-    if(l!=='de'&&l!=='en'){ location.href='https://'+l+'.'+D+location.pathname+location.hash; return; }
+    if(l!=='de'&&l!=='en'){ location.href='https://'+l+'.'+DOM+location.pathname+location.hash; return; }
     if(own) set('glarc-lang',l);
     var p=new URLSearchParams(location.search); p.set('lang',l);
     location.href='https://'+W+location.pathname+'?'+p+location.hash;
