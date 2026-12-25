@@ -43,4 +43,4 @@ Neue Einträge oben in items einfügen, "updated" auf jetzt setzen. Höchstens 3
 gh api repos/GlarcHans/glarc-news/contents/news.json (GET für sha, dann PUT mit base64-Inhalt, message "News JJJJ-MM-TT: N Meldungen").
 
 ## Englische Website (en.json)
-glarc.de zeigt Deutsch und Englisch ohne Weglot. Das Skript glarc-lang-script (Quelle: sprachumschaltung.html) ersetzt im englischen Modus die deutschen Texte anhand von en.json. Neuer oder geänderter Text auf glarc.de braucht dort einen Eintrag unter "text" (deutscher Text = englischer Text, "¦" trennt Textstücke innerhalb eines Absatzes), neue Seiten zusätzlich unter "page" (Titel, Beschreibung). Fehlt ein Eintrag, bleibt die Stelle deutsch.
+glarc.de zeigt Deutsch und Englisch ohne Weglot. Das Skript glarc-sprache-script (Quelle: sprachumschaltung.html) ersetzt im englischen Modus die deutschen Texte anhand von en.json. Neuer oder geänderter Text auf glarc.de braucht dort einen Eintrag unter "text" (deutscher Text = englischer Text, "¦" trennt Textstücke innerhalb eines Absatzes), neue Seiten zusätzlich unter "page" (Titel, Beschreibung). Fehlt ein Eintrag, bleibt die Stelle deutsch.
