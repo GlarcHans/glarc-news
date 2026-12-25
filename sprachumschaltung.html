@@ -1,0 +1,138 @@
+<script id="glarc-lang-script">
+(function(){
+  /* GLARC: eigene Sprachversionen Deutsch/Englisch, ohne Weglot (Dez. 2026).
+     Englische Texte: en.json im Repo GlarcHans/glarc-news. News: Feld "en" je Meldung in news.json. */
+  var RAW='https://raw.githubusercontent.com/GlarcHans/glarc-news/main/';
+  var host=location.hostname, q=new URLSearchParams(location.search);
+  if(host==='en.glarc.de'){ q.set('lang','en'); location.replace('https://www.glarc.de'+location.pathname+'?'+q+location.hash); return; }
+  var own=host==='www.glarc.de'||host==='glarc.de';
+  function get(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+  function set(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+  var lang='de';
+  if(own){
+    lang=q.get('lang'); if(lang!=='de'&&lang!=='en') lang=get('glarc-lang');
+    if(lang!=='de'&&lang!=='en') lang=/^de/i.test(navigator.language||'de')?'de':'en';
+    set('glarc-lang',lang); set('wglang','de');
+  }
+  window.glarcLang=lang;
+
+  /* Sprachwähler */
+  var GLOBE='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"></path></svg>';
+  /* Tagalog und Arabisch laufen bis zur Kündigung über Weglot-Subdomains; danach die beiden Einträge löschen. */
+  var LANGS=[['de','Deutsch'],['en','English'],['tl','Tagalog'],['ar','العربية']];
+  var cur=own?lang:host.split('.')[0];
+  function go(l){
+    if(l!=='de'&&l!=='en'){ location.href='https://'+l+'.glarc.de'+location.pathname+location.hash; return; }
+    if(own) set('glarc-lang',l);
+    var p=new URLSearchParams(location.search); p.set('lang',l);
+    location.href='https://www.glarc.de'+location.pathname+'?'+p+location.hash;
+  }
+  function add(){
+    var links=document.querySelector('#glarc-custom-nav .glarc-nav-links'); if(!links) return false;
+    if(links.querySelector('.glarc-lang')) return true;
+    links.insertBefore(make(),links.firstChild); return true;
+  }
+  function make(){
+    var sw=document.createElement('div');
+    sw.className='glarc-lang notranslate'; sw.setAttribute('data-wg-notranslate',''); sw.setAttribute('role','group');
+    sw.setAttribute('aria-label',lang==='en'?'Choose language':'Sprache wählen');
+    sw.innerHTML=GLOBE+LANGS.map(function(x,i){var on=x[0]===cur;
+      return (i?'<span class="glarc-lang-sep">/</span>':'')+'<button type="button" data-lang="'+x[0]+'" lang="'+x[0]+'"'+(on?' class="is-active"':'')+' aria-pressed="'+on+'">'+x[1]+'</button>';}).join('');
+    sw.addEventListener('click',function(e){var b=e.target.closest('button[data-lang]'); if(b) go(b.getAttribute('data-lang'));});
+    return sw;
+  }
+  /* Seiten ohne eigenes Menü (/bewerben, /integration): kleiner Umschalter unten links */
+  function loose(){
+    if(document.getElementById('glarc-custom-nav')||document.querySelector('.glarc-lang-x')) return;
+    var d=document.createElement('div'); d.className='glarc-lang-x notranslate'; d.setAttribute('data-wg-notranslate','');
+    d.style.cssText='position:fixed;left:14px;bottom:14px;z-index:9998;background:#fff;border:1px solid #D5DAE5;border-radius:8px;padding:8px 12px;font:600 14px Calibri,Segoe UI,Arial,sans-serif;box-shadow:0 2px 8px rgba(27,63,110,.18)';
+    d.innerHTML=lang==='en'?'<a href="#" data-l="de" lang="de" style="color:#1B3F6E">Deutsch</a>':'<a href="#" data-l="en" lang="en" style="color:#1B3F6E">English</a>';
+    d.firstChild.addEventListener('click',function(e){e.preventDefault();go(this.getAttribute('data-l'));});
+    document.body.appendChild(d);
+  }
+  if(own) window.addEventListener('load',function(){setTimeout(loose,1500);});
+  var n=0,t=setInterval(function(){ if(add()||++n>150) clearInterval(t); },100);
+  if(lang!=='en') return;
+
+  /* Übersetzung */
+  var root=document.documentElement; root.lang='en';
+  var st=document.createElement('style'); st.textContent='html.glarc-tr body{opacity:0!important}'; document.head.appendChild(st);
+  root.classList.add('glarc-tr');
+  function show(){root.classList.remove('glarc-tr');}
+  setTimeout(show,2500);
+  var D={text:{},attr:{},page:{}}, N={}, done=new WeakMap(), ready=false;
+  function sq(s){return String(s).replace(/\s+/g,' ').trim();}
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function date(s){return s.replace(/\b(\d\d)\.(\d\d)\.(\d{4})\b/g,function(m,d,mo,y){return (+mo>=1&&+mo<=12)?(+d)+' '+MON[mo-1]+' '+y:m;});}
+  function has(o,k){return Object.prototype.hasOwnProperty.call(o,k);}
+  function lookup(k){
+    if(has(D.text,k)) return D.text[k];
+    if(has(N,k)) return N[k];
+    var m;
+    if((m=k.match(/^(\d\d\.\d\d\.\d{4} ·)¦(.+)$/))) return date(m[1])+'¦'+(D.text[m[2]]||m[2]);
+    if((m=k.match(/^([^¦]+)¦(· .*\d{4})$/))) return (D.text[m[1]]||m[1])+'¦'+date(m[2]);
+    if((m=k.match(/^Quelle:¦(.+)$/))) return 'Source:¦'+m[1];
+    if((m=k.match(/^Stand: (\d\d\.\d\d\.\d{4})$/))) return 'As of '+date(m[1]);
+    if(/^\d\d\.\d\d\.\d{4}$/.test(k)) return date(k);
+    return null;
+  }
+  var INL=/^(A|B|STRONG|EM|I|SPAN|SMALL|BR|SUP|SUB|U|MARK|TSPAN|TIME)$/i;
+  var BL=/^(P|H[1-6]|LI|TD|TH|LABEL|SUMMARY|BUTTON|BLOCKQUOTE|FIGCAPTION|DT|DD|OPTION|LEGEND)$/i;
+  function orig(x){var r=done.get(x); return r&&r[1]===x.data?r[0]:x.data;}
+  function put(x,s){
+    var o=orig(x), v=o.match(/^\s*/)[0]+s+o.match(/\s*$/)[0];
+    if(x.data!==v){x.data=v;} done.set(x,[o,v]);
+  }
+  function run(){
+    if(!ready||!document.body) return;
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),x,g=new Map();
+    while((x=w.nextNode())){
+      if(!x.data.trim()) continue;
+      var p=x.parentElement; if(!p||p.closest('script,style,noscript,.notranslate,iframe,template,textarea')) continue;
+      var b=p,top=x; while(b&&INL.test(b.tagName)){top=b;b=b.parentElement;} if(!b) continue;
+      var direct=Array.prototype.some.call(b.childNodes,function(c){return c.nodeType===3&&c.data.trim();});
+      var k=(BL.test(b.tagName)||direct)?b:top;
+      if(!g.has(k)) g.set(k,[]); g.get(k).push(x);
+    }
+    g.forEach(function(a){
+      var tr=lookup(a.map(function(y){return sq(orig(y));}).join('¦'));
+      if(tr!==null){var s=tr.split('¦'); if(s.length===a.length){a.forEach(function(y,i){put(y,s[i]);});return;}}
+      if(a.length>1) a.forEach(function(y){var z=lookup(sq(orig(y))); if(z!==null) put(y,z);});
+    });
+    ['placeholder','title','aria-label','alt'].forEach(function(n){
+      Array.prototype.forEach.call(document.body.querySelectorAll('['+n+']'),function(e){var v=sq(e.getAttribute(n)); if(has(D.attr,v)) e.setAttribute(n,D.attr[v]);});
+    });
+    Array.prototype.forEach.call(document.body.querySelectorAll('input[type=submit]'),function(e){if(has(D.attr,e.value)) e.value=D.attr[e.value];});
+  }
+  function meta(){
+    var path=location.pathname.replace(/\/+$/,'')||'/', m=D.page[path];
+    if(m){
+      document.title=m[0];
+      ['meta[name=description]','meta[property="og:description"]','meta[name="twitter:description"]'].forEach(function(s){var e=document.querySelector(s); if(e&&m[1]) e.setAttribute('content',m[1]);});
+      ['meta[property="og:title"]','meta[name="twitter:title"]'].forEach(function(s){var e=document.querySelector(s); if(e) e.setAttribute('content',m[0]);});
+    }
+    var c=document.querySelector('link[rel=canonical]'); if(c) c.href='https://www.glarc.de'+location.pathname+'?lang=en';
+  }
+  function start(){
+    run(); meta(); show();
+    var pend=0;
+    new MutationObserver(function(){ if(pend) return; pend=setTimeout(function(){pend=0;run();},50); }).observe(document.body,{childList:true,subtree:true,characterData:true});
+  }
+  function dom(f){ if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',f); else f(); }
+  function news(){
+    if(!/^\/(home|news)?\/?$/.test(location.pathname)) return Promise.resolve();
+    return fetch(RAW+'news.json?t='+Math.floor(Date.now()/3600000)).then(function(r){return r.json();}).then(function(d){
+      (d.items||[]).forEach(function(i){
+        var e=i.en; if(!e) return;
+        ['title','teaser','relevance'].forEach(function(f){if(i[f]&&e[f]) N[sq(i[f])]=e[f];});
+        if(e.source_name&&i.source_name) N[sq(i.source_name)]=e.source_name;
+        if(i.summary&&e.summary&&i.summary.length===e.summary.length) i.summary.forEach(function(p,j){N[sq(p)]=e.summary[j];});
+      });
+    }).catch(function(){});
+  }
+  Promise.all([
+    fetch(RAW+'en.json?t='+Math.floor(Date.now()/3600000)).then(function(r){if(!r.ok) throw 0; return r.json();}).then(function(d){D=d;ready=true;}),
+    news()
+  ]).then(function(){dom(start);}).catch(show);
+})();
+</script>

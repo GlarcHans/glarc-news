@@ -29,9 +29,18 @@ Ziel: Jeden Morgen 3–6 neue, relevante Meldungen zur Arbeitskräftevermittlung
   "summary": ["Absatz 1", "Absatz 2"],     // 60–140 Wörter gesamt
   "relevance": "1–2 Sätze: Was bedeutet das für Arbeitgeber, die internationale Fachkräfte einstellen?",
   "source_name": "Name der Quelle",
-  "source_url": "https://…"
+  "source_url": "https://…",
+  "en": {                                   // Pflicht seit 25.12.2026: englische Fassung
+    "title": "…", "teaser": "…",
+    "summary": ["paragraph 1", "paragraph 2"],  // gleich viele Absätze wie im deutschen Text
+    "relevance": "…"
+  }
 }
+Englische Fassung: britische Schreibweise, gleiche Fakten und Zahlen wie im Deutschen (15,49 Euro = €15.49), Quellen- und Kategorienamen bleiben deutsch im deutschen Teil. Kategorien übersetzt die Website über en.json; eine neue Kategorie dort unter "text" ergänzen.
 Neue Einträge oben in items einfügen, "updated" auf jetzt setzen. Höchstens 300 Einträge behalten (älteste entfernen). JSON vor dem Commit mit python -m json.tool prüfen.
 
 ## Veröffentlichen
 gh api repos/GlarcHans/glarc-news/contents/news.json (GET für sha, dann PUT mit base64-Inhalt, message "News JJJJ-MM-TT: N Meldungen").
+
+## Englische Website (en.json)
+glarc.de zeigt Deutsch und Englisch ohne Weglot. Das Skript glarc-lang-script (Quelle: sprachumschaltung.html) ersetzt im englischen Modus die deutschen Texte anhand von en.json. Neuer oder geänderter Text auf glarc.de braucht dort einen Eintrag unter "text" (deutscher Text = englischer Text, "¦" trennt Textstücke innerhalb eines Absatzes), neue Seiten zusätzlich unter "page" (Titel, Beschreibung). Fehlt ein Eintrag, bleibt die Stelle deutsch.
