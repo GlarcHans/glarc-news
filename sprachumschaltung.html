@@ -1,4 +1,5 @@
-<script id="glarc-lang-script">
+<!-- GLARC: eigene Sprachversionen Deutsch/Englisch, eingefuegt 25.12.2026 -->
+<script id="glarc-sprache-script">
 (function(){
   /* GLARC: eigene Sprachversionen Deutsch/Englisch, ohne Weglot (Dez. 2026).
      Englische Texte: en.json im Repo GlarcHans/glarc-news. News: Feld "en" je Meldung in news.json. */
@@ -11,7 +12,7 @@
   var lang='de';
   if(own){
     lang=q.get('lang'); if(lang!=='de'&&lang!=='en') lang=get('glarc-lang');
-    if(lang!=='de'&&lang!=='en') lang=/^de/i.test(navigator.language||'de')?'de':'en';
+    if(lang!=='de'&&lang!=='en') lang=/bot|crawl|spider|slurp|preview|facebookexternalhit|lighthouse/i.test(navigator.userAgent)||/^de/i.test(navigator.language||'de')?'de':'en'; /* Suchmaschinen sehen ohne ?lang=en die deutsche Seite */
     set('glarc-lang',lang); set('wglang','de');
   }
   window.glarcLang=lang;
@@ -29,7 +30,9 @@
   }
   function add(){
     var links=document.querySelector('#glarc-custom-nav .glarc-nav-links'); if(!links) return false;
-    if(links.querySelector('.glarc-lang')) return true;
+    var old=links.querySelector('.glarc-lang');
+    if(old&&old.getAttribute('data-glarc-own')) return true;
+    if(old) old.parentNode.removeChild(old);
     links.insertBefore(make(),links.firstChild); return true;
   }
   function make(){
@@ -39,6 +42,13 @@
     sw.innerHTML=GLOBE+LANGS.map(function(x,i){var on=x[0]===cur;
       return (i?'<span class="glarc-lang-sep">/</span>':'')+'<button type="button" data-lang="'+x[0]+'" lang="'+x[0]+'"'+(on?' class="is-active"':'')+' aria-pressed="'+on+'">'+x[1]+'</button>';}).join('');
     sw.addEventListener('click',function(e){var b=e.target.closest('button[data-lang]'); if(b) go(b.getAttribute('data-lang'));});
+    sw.setAttribute('data-glarc-own','1');
+    /* Der ältere Weglot-Umschalter steckt noch in den Seiten-Injections: er darf Inhalt und Markierung nicht überschreiben */
+    try{Object.defineProperty(sw,'innerHTML',{configurable:true,get:function(){return '';},set:function(){}});}catch(e){}
+    function fix(){Array.prototype.forEach.call(sw.querySelectorAll('button[data-lang]'),function(b){var on=b.getAttribute('data-lang')===cur;
+      if(b.classList.contains('is-active')!==on) b.classList.toggle('is-active',on);
+      if(b.getAttribute('aria-pressed')!==String(on)) b.setAttribute('aria-pressed',String(on));});}
+    new MutationObserver(fix).observe(sw,{subtree:true,attributes:true,attributeFilter:['class','aria-pressed']});
     return sw;
   }
   /* Seiten ohne eigenes Menü (/bewerben, /integration): kleiner Umschalter unten links */
