@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-25T06:23:08+01:00",
+  "updated": "2026-12-26T06:22:39+01:00",
   "items": [
+    {
+      "id": "2026-12-26-dmw-warnung-betrugsmaschen",
+      "published": "2026-12-26",
+      "source_date": "2026-12-25",
+      "category": "Philippinen",
+      "title": "Philippinen: DMW warnt vor vier Maschen illegaler Anwerber",
+      "teaser": "Das Migrationsministerium nennt typische Tricks unseriöser Vermittler: erfundene Stellen, gestohlene Agenturnamen, Touristenvisa und Anwerbung über Drittländer.",
+      "summary": [
+        "Das philippinische Migrationsministerium DMW warnt vor Anwerbern, die hohe Gehälter und eine schnelle Ausreise versprechen und dann auf sofortige Zahlung drängen. Es beschreibt vier Muster: falsche oder nicht genehmigte Stellenangebote, Missbrauch von Namen und Logos lizenzierter Agenturen, als Reise oder Schulung getarnte Anwerbung sowie die Ansprache von Filipinos, die bereits im Ausland leben.",
+        "Warnzeichen sind Zahlungen auf private Konten, Reisen mit Touristenvisum, fehlende schriftliche Verträge und keine Termine in den gemeldeten Agenturräumen. Zusammen mit Meta und TikTok wurden laut DMW in vier Jahren rund 250.000 betrügerische Stellenanzeigen entfernt."
+      ],
+      "relevance": "Seriöse Arbeitgeber schaffen Vertrauen mit schriftlichem Vertrag, genehmigter Stelle und lizenzierter Partneragentur. Es lohnt sich, zu prüfen, ob der eigene Firmenname in fremden Anzeigen auftaucht.",
+      "source_name": "Daily Tribune",
+      "source_url": "https://tribune.net.ph/2026/12/25/dmw-flags-rising-scams-trafficking",
+      "en": {
+        "title": "Philippines: DMW warns of four schemes used by illegal recruiters",
+        "teaser": "The migrant workers ministry lists typical tricks of rogue recruiters: invented jobs, stolen agency names, tourist visas and recruitment via third countries.",
+        "summary": [
+          "The Philippine Department of Migrant Workers (DMW) is warning about recruiters who promise high salaries and quick departure and then press for immediate payment. It describes four patterns: fake or unapproved job offers, misuse of the names and logos of licensed agencies, recruitment disguised as travel or training, and approaches to Filipinos already living abroad.",
+          "Warning signs are payments to private accounts, travel on a tourist visa, no written contract and no meetings at the registered agency office. Working with Meta and TikTok, the DMW says around 250,000 fraudulent job adverts have been removed in four years."
+        ],
+        "relevance": "Reputable employers build trust with a written contract, an approved job and a licensed partner agency. It is worth checking whether your own company name appears in adverts placed by others."
+      }
+    },
+    {
+      "id": "2026-12-26-ifo-beschaeftigungsbarometer-dezember",
+      "published": "2026-12-26",
+      "source_date": "2026-12-21",
+      "category": "Arbeitsmarkt",
+      "title": "ifo: Unternehmen planen zum Jahresende mit weniger Personal",
+      "teaser": "Das ifo-Beschäftigungsbarometer sinkt im Dezember auf 93,4 Punkte. Vor allem die Industrie will Stellen abbauen, auf dem Bau halten sich die Pläne die Waage.",
+      "summary": [
+        "Die Unternehmen in Deutschland sind bei Neueinstellungen vorsichtiger geworden. Das Beschäftigungsbarometer des ifo Instituts fiel im Dezember auf 93,4 Punkte, nach 94,7 Punkten im November. Es ist der zweite Rückgang in Folge. ifo-Umfrageleiter Klaus Wohlrabe rechnet damit, dass der Stellenabbau in vielen Branchen Anfang 2027 weitergeht.",
+        "Besonders stark ist der Druck in der Autoindustrie, auch der Handel plant mit weniger Personal. Die Elektroindustrie sucht dagegen weiter Beschäftigte. Im Baugewerbe gleichen sich Einstellungen und Abbau nahezu aus, Dienstleister planen derzeit unter dem Strich keine zusätzlichen Stellen."
+      ],
+      "relevance": "Die Lage unterscheidet sich stark je nach Branche. Zu Pflege, Gastgewerbe und Lkw-Verkehr nennt die Meldung keine eigenen Werte; Betriebe sollten ihren Bedarf daher nicht allein am Gesamtwert ausrichten.",
+      "source_name": "FinanzNachrichten (Dow Jones)",
+      "source_url": "https://www.finanznachrichten.de/nachrichten-2026-12/70435542-ifo-deutsche-unternehmen-wollen-mehr-stellen-abbauen-015.htm",
+      "en": {
+        "title": "ifo: companies plan with fewer staff at the end of the year",
+        "teaser": "The ifo Employment Barometer falls to 93.4 points in December. Industry in particular wants to cut jobs, while plans in construction are roughly balanced.",
+        "summary": [
+          "Companies in Germany have become more cautious about hiring. The ifo Institute’s Employment Barometer fell to 93.4 points in December, from 94.7 points in November. It is the second decline in a row. Klaus Wohlrabe, head of surveys at ifo, expects job cuts to continue in many sectors in early 2027.",
+          "The pressure is particularly strong in the car industry, and retailers and wholesalers are also planning with fewer staff. The electrical industry, by contrast, is still looking for workers. In construction, hiring and job cuts almost balance out, while service providers currently plan no additional jobs on balance."
+        ],
+        "relevance": "The situation differs greatly from sector to sector. The report gives no separate figures for care, hospitality or road haulage, so companies should not base their staffing needs on the overall figure alone."
+      }
+    },
+    {
+      "id": "2026-12-26-ifo-gastgewerbe-dezember",
+      "published": "2026-12-26",
+      "source_date": "2026-12-21",
+      "category": "Gastronomie",
+      "title": "Gastgewerbe: Stimmung in Hotels und Restaurants hellt sich im Dezember auf",
+      "teaser": "Das ifo-Geschäftsklima der Gastronomie erreicht mit plus 10,0 Punkten den Jahreshöchstwert. Auch Hotels liegen erstmals 2026 knapp im Plus.",
+      "summary": [
+        "Hotels und Restaurants beurteilen ihre Lage zum Jahresende deutlich besser. In der Gastronomie stieg das ifo-Geschäftsklima von minus 1,2 Punkten im November auf plus 10,0 im Dezember, den höchsten Wert des Jahres. Die Erwartungen für die kommenden Monate drehten von minus 15,0 auf plus 2,7 Punkte.",
+        "In der Beherbergung kletterte der Index von minus 5,8 auf plus 0,3 Punkte und damit erstmals 2026 in den positiven Bereich. Die aktuelle Lage bewerten die Betriebe dort mit plus 9,7 Punkten, die Erwartungen bleiben mit minus 8,7 Punkten jedoch negativ."
+      ],
+      "relevance": "Wer für die Saison 2027 Personal aus dem Ausland braucht, sollte früh planen, denn Anerkennung und Visum brauchen Vorlauf. Angaben zum Personalbedarf enthält die Umfrage nicht.",
+      "source_name": "Tageskarte",
+      "source_url": "https://www.tageskarte.io/zahlen/detail/ifo-geschaeftsklima-in-beherbergung-und-gastronomie-steigt-deutlich.html",
+      "en": {
+        "title": "Hospitality: mood in hotels and restaurants brightens in December",
+        "teaser": "The ifo business climate for restaurants reaches plus 10.0 points, its highest level of the year. Hotels are also just in positive territory for the first time in 2026.",
+        "summary": [
+          "Hotels and restaurants rate their situation much more favourably at the end of the year. In the restaurant sector, the ifo business climate rose from minus 1.2 points in November to plus 10.0 in December, the highest figure of the year. Expectations for the coming months turned from minus 15.0 to plus 2.7 points.",
+          "For accommodation providers, the index climbed from minus 5.8 to plus 0.3 points, moving into positive territory for the first time in 2026. Businesses there rate their current situation at plus 9.7 points, but expectations remain negative at minus 8.7 points."
+        ],
+        "relevance": "Anyone who needs staff from abroad for the 2027 season should plan early, because recognition and visas take time. The survey contains no information on staffing needs."
+      }
+    },
+    {
+      "id": "2026-12-26-teilkrankschreibung-ab-2028",
+      "published": "2026-12-26",
+      "source_date": "2026-12-18",
+      "category": "Gesetze",
+      "title": "Teilkrankschreibung: Regeln beschlossen, Start voraussichtlich Mitte 2028",
+      "teaser": "Bei längerer Krankheit sollen Beschäftigte künftig freiwillig stundenweise arbeiten können. Arbeitgeber müssen zustimmen und binnen sieben Tagen antworten.",
+      "summary": [
+        "Der Gemeinsame Bundesausschuss hat am 17. Dezember die Einzelheiten zur Teilkrankschreibung beschlossen. Sie ist für Beschäftigte gedacht, die wegen einer nicht nur geringfügigen Erkrankung voraussichtlich länger als vier Wochen ausfallen. Ärztinnen und Ärzte können dann eine Arbeitsunfähigkeit von 25, 50 oder 75 Prozent der Wochenarbeitszeit bescheinigen, jeweils für höchstens einen Monat.",
+        "Die Teilnahme ist freiwillig, und der Arbeitgeber muss zustimmen. Er hat sieben Kalendertage Zeit für eine Antwort. Lehnt er ab, gilt die volle Krankschreibung. Noch sind die Regeln nicht in Kraft: Das Bundesgesundheitsministerium prüft sie, der Start ist etwa zum 1. Juli 2028 vorgesehen. Das Hamburger Modell zur Wiedereingliederung bleibt bestehen."
+      ],
+      "relevance": "Aktuell besteht kein Handlungsbedarf. Bis zum Start können Betriebe überlegen, welche Tätigkeiten sich für verkürzte Einsätze eignen und wer Anfragen fristgerecht beantwortet.",
+      "source_name": "Tageskarte (dpa)",
+      "source_url": "https://www.tageskarte.io/zahlen/detail/teilkrankschreibung-ab-2028-was-fuer-arbeitgeber-und-arbeitnehmer-gilt.html",
+      "en": {
+        "title": "Partial sick leave: rules adopted, start expected in mid-2028",
+        "teaser": "During longer illness, employees should in future be able to work reduced hours voluntarily. Employers must agree and reply within seven days.",
+        "summary": [
+          "On 17 December, the Federal Joint Committee, which sets rules for Germany’s statutory health system, adopted the details of partial sick leave. It is intended for employees who are expected to be off work for more than four weeks because of an illness that is not minor. Doctors will then be able to certify incapacity for 25, 50 or 75 percent of weekly working hours, for no more than one month at a time.",
+          "Participation is voluntary and the employer must agree. Employers have seven calendar days to reply. If they decline, full sick leave applies. The rules are not yet in force: the Federal Ministry of Health is reviewing them, and the start is planned for around 1 July 2028. The existing “Hamburg model” for a gradual return to work remains in place."
+        ],
+        "relevance": "There is no need to act at present. Before the start, companies can consider which tasks suit shorter shifts and who will answer requests on time."
+      }
+    },
     {
       "id": "2026-12-25-bayern-zsef-allein-zustaendig",
       "published": "2026-12-25",
