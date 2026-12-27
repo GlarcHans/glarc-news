@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-26T06:22:39+01:00",
+  "updated": "2026-12-27T06:23:56+01:00",
   "items": [
+    {
+      "id": "2026-12-27-landwirtschaft-aenderungen-2027",
+      "published": "2026-12-27",
+      "source_date": "2026-12-21",
+      "category": "Gesetze",
+      "title": "Landwirtschaft 2027: Längere Fristen für kurzfristige Beschäftigung bleiben",
+      "teaser": "Agrarbetriebe können Aushilfen weiterhin bis zu 15 Wochen oder 90 Arbeitstage sozialversicherungsfrei beschäftigen. Lohn und Ausbildungsvergütung steigen.",
+      "summary": [
+        "Der Deutsche Bauernverband hat zusammengestellt, was sich für landwirtschaftliche Betriebe zum 1. Januar 2027 ändert. Unverändert bleibt die Sonderregel für kurzfristige Beschäftigung: In der Landwirtschaft ist sie bis zu 15 Wochen oder 90 Arbeitstage sozialversicherungsfrei, in anderen Branchen nur drei Monate oder 70 Arbeitstage. Bei Mischbetrieben zählt der Schwerpunkt der Tätigkeit.",
+        "Teurer wird Personal trotzdem: Der Mindestlohn steigt auf 14,60 Euro. Die Mindestvergütung für angehende Landwirtinnen und Landwirte liegt 2027 bei 764 Euro im ersten, 902 Euro im zweiten und 1.031 Euro im dritten Lehrjahr. Auch die Sachbezugswerte steigen, für Verpflegung auf 355 Euro und für Unterkunft auf 289 Euro im Monat. Ab 1. August 2027 gilt zudem eine neue Ausbildungsverordnung für den Beruf."
+      ],
+      "relevance": "Betriebe mit Saisonkräften oder internationalen Azubis sollten Lohn, Unterkunft und Verpflegung für 2027 neu kalkulieren. Ob eine Arbeitserlaubnis nötig ist, muss unabhängig von der Sozialversicherung geklärt werden.",
+      "source_name": "Deutscher Bauernverband",
+      "source_url": "https://www.bauernverband.de/pressemitteilungen/rechtliche-aenderungen-fuer-die-landwirtschaft-zum-01012027-48752",
+      "en": {
+        "title": "Farming in 2027: longer limits for short-term employment remain in place",
+        "teaser": "Farms can still employ temporary staff free of social insurance for up to 15 weeks or 90 working days. Wages and training pay are rising.",
+        "summary": [
+          "The German Farmers’ Association (DBV) has summarised what changes for farms on 1 January 2027. The special rule on short-term employment stays the same: in agriculture it is free of social insurance for up to 15 weeks or 90 working days, in other sectors only for three months or 70 working days. For mixed businesses, the main focus of the work decides.",
+          "Staff will still cost more: the minimum wage rises to €14.60. Minimum pay for trainee farmers in 2027 is €764 in the first year, €902 in the second and €1,031 in the third. The official values for benefits in kind also rise, to €355 a month for meals and €289 for accommodation. New training regulations for the occupation also apply from 1 August 2027."
+        ],
+        "relevance": "Farms with seasonal workers or international trainees should recalculate wages, accommodation and meals for 2027. Whether a work permit is needed must be checked separately from social insurance."
+      }
+    },
+    {
+      "id": "2026-12-27-minijob-abgaben-2027",
+      "published": "2026-12-27",
+      "source_date": "2026-12-22",
+      "category": "Gesetze",
+      "title": "Minijobs: Krankenkassen-Pauschale steigt im Januar, höhere Pauschsteuer noch nicht",
+      "teaser": "Gewerbliche Arbeitgeber zahlen ab 2027 pauschal 17,5 statt 13 Prozent an die Krankenversicherung. Die geplante höhere Pauschsteuer kommt nicht zum Jahreswechsel.",
+      "summary": [
+        "Minijobs werden für gewerbliche Arbeitgeber ab Januar 2027 teurer. Der Pauschalbeitrag zur Krankenversicherung steigt von 13 auf 17,5 Prozent. Die Abgaben summieren sich damit laut Deutscher Handwerks Zeitung auf rund 35,7 Prozent, nach höchstens 31,17 Prozent im Jahr 2026. Die Verdienstgrenze liegt künftig bei 633 Euro im Monat.",
+        "Nicht zum Jahreswechsel kommt die geplante Anhebung der Pauschsteuer von 2 auf 5 Prozent, weil der Bundesrat im Dezember nicht mehr darüber abgestimmt hat. Für 2028 ist zusätzlich ein Pflegebeitrag der Arbeitgeber von 3,6 Prozent vorgesehen. Ein Referentenentwurf sieht außerdem vor, dass sich gewerbliche Minijobber ab 2028 nicht mehr von der Rentenversicherungspflicht befreien lassen können; beschlossen ist das nicht."
+      ],
+      "relevance": "Gerade im Gastgewerbe lohnt ein Vergleich: Mit den höheren Abgaben schrumpft der Kostenabstand zwischen mehreren Minijobs und einer festen Stelle, die sich auch mit einer internationalen Fachkraft besetzen lässt.",
+      "source_name": "Deutsche Handwerks Zeitung",
+      "source_url": "https://www.deutsche-handwerks-zeitung.de/minijob-633-euro-311680/",
+      "en": {
+        "title": "Mini-jobs: health insurance flat rate rises in January, higher flat tax not yet",
+        "teaser": "From 2027 commercial employers pay a flat 17.5 per cent instead of 13 per cent to health insurance. The planned higher flat tax will not start at the new year.",
+        "summary": [
+          "Mini-jobs become more expensive for commercial employers from January 2027. The flat-rate health insurance contribution rises from 13 to 17.5 per cent. According to Deutsche Handwerks Zeitung, total charges then add up to around 35.7 per cent, compared with a maximum of 31.17 per cent in 2026. The earnings limit will be €633 a month.",
+          "The planned increase in the flat tax from 2 to 5 per cent will not come at the new year because the Bundesrat did not vote on it in December. For 2028, an additional employer contribution of 3.6 per cent to long-term care insurance is envisaged. A ministry draft would also stop commercial mini-jobbers from opting out of compulsory pension insurance from 2028; this has not been adopted."
+        ],
+        "relevance": "A comparison is worthwhile, especially in hospitality: higher charges narrow the cost gap between several mini-jobs and one permanent position, which can also be filled with an international skilled worker."
+      }
+    },
+    {
+      "id": "2026-12-27-triple-win-philippinen-ende-2027",
+      "published": "2026-12-27",
+      "source_date": "2026-11-21",
+      "category": "Philippinen",
+      "title": "Pflegekräfte: „Triple Win“ mit den Philippinen soll Ende Juli 2027 auslaufen",
+      "teaser": "Nach philippinischen Angaben endet das staatliche Vermittlungsprogramm am 31. Juli 2027. Manila schlägt eine neue Ausbildungspartnerschaft mit Deutschland vor.",
+      "summary": [
+        "Das staatliche Programm „Triple Win“, über das seit 2013 mehr als 2.630 philippinische Pflegekräfte nach Deutschland kamen, soll am 31. Juli 2027 enden. Das berichtet The Global Filipino Magazine über die zehnte Sitzung des philippinisch-deutschen Gemeinsamen Ausschusses im November in Berlin.",
+        "Die philippinische Seite wirbt für eine „Global Skills Partnership“ als neues Modell. Beide Länder sollen gemeinsam in die Pflegeausbildung auf den Philippinen investieren, etwa mit Stipendien, Fortbildung für Lehrkräfte und neuen Schulungsräumen. Für Pflegekräfte, die bereits im Programm sind, verlangt Manila einen geordneten Übergang und Lösungen für offene Fragen zu Beschäftigung und Anerkennung. Das neue Modell ist bisher ein Vorschlag."
+      ],
+      "relevance": "Einrichtungen, die über Triple Win einstellen, sollten den Zeitplan früh mit ihren Ansprechpartnern klären. Wer 2027 Pflegekräfte von den Philippinen gewinnen will, sollte auch andere zugelassene Wege prüfen.",
+      "source_name": "The Global Filipino Magazine",
+      "source_url": "https://theglobalfilipinomagazine.com/philippines-seeks-german-support-for-nursing-scholarships-and-training-as-old-program-ends/",
+      "en": {
+        "title": "Nurses: “Triple Win” with the Philippines due to end in late July 2027",
+        "teaser": "According to Philippine sources, the state recruitment programme ends on 31 July 2027. Manila is proposing a new training partnership with Germany.",
+        "summary": [
+          "The state programme “Triple Win”, which has brought more than 2,630 Filipino nurses to Germany since 2013, is due to end on 31 July 2027. The Global Filipino Magazine reported this in its coverage of the tenth meeting of the Philippine-German Joint Committee in Berlin in November.",
+          "The Philippine side is promoting a “Global Skills Partnership” as a new model. Both countries would invest together in nursing education in the Philippines, for example through scholarships, development for teaching staff and new training facilities. For nurses already in the programme, Manila is asking for an orderly transition and solutions to open questions on employment and recognition. The new model is only a proposal so far."
+        ],
+        "relevance": "Facilities that hire through Triple Win should clarify the timetable with their contacts early on. Anyone hoping to recruit nurses from the Philippines in 2027 should also look at other authorised routes."
+      }
+    },
     {
       "id": "2026-12-26-dmw-warnung-betrugsmaschen",
       "published": "2026-12-26",
