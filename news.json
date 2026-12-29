@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-28T06:23:00+01:00",
+ "updated": "2026-12-29T06:23:44+01:00",
  "items": [
+  {
+   "id": "2026-12-29-ihk-cottbus-internationale-azubis",
+   "published": "2026-12-29",
+   "source_date": "2026-12-11",
+   "category": "Prozesse",
+   "title": "Azubis aus dem Ausland: IHK Cottbus rechnet mit sechs bis zwölf Monaten Vorlauf",
+   "teaser": "174 ausländische Auszubildende zählt die IHK Cottbus in Südbrandenburg. Vom Vertragsangebot bis zum Start vergehen meist sechs bis zwölf Monate.",
+   "summary": [
+    "In den Mitgliedsbetrieben der IHK Cottbus lernten Ende November 174 Auszubildende mit ausländischem Pass, nach 177 im Jahr 2025 und 167 im Jahr 2024. Sie kommen unter anderem aus Vietnam, der Ukraine, Syrien und der Mongolei. Gefragt sind vor allem Berufe in Küche, Restaurant und Hotel sowie in der Lagerlogistik.",
+    "Zwischen dem ersten Vertragsangebot und dem Ausbildungsbeginn liegen nach Angaben der Kammer in der Regel sechs bis zwölf Monate. Als größte Hürde nennt sie das Zusammenspiel mehrerer Stellen, auch Behördentermine können lange dauern. Eine Servicestelle, die im Mai gestartet ist, hat bisher elf Unternehmen begleitet und betreut derzeit zwölf Auszubildende."
+   ],
+   "relevance": "Wer im Spätsommer 2027 Auszubildende aus dem Ausland beschäftigen möchte, sollte jetzt mit Auswahl und Vertrag beginnen. Der genaue Zeitbedarf hängt von Herkunftsland und Behörde ab.",
+   "source_name": "Niederlausitz aktuell",
+   "source_url": "https://www.niederlausitz-aktuell.de/niederlausitz-aktuell/orte/cottbus/336210/ihk-cottbus-zaehlt-174-auslaendische-azubis-in-suedbrandenburg.html",
+   "en": {
+    "title": "Trainees from abroad: Cottbus chamber advises allowing six to twelve months",
+    "teaser": "The Cottbus Chamber of Industry and Commerce counts 174 foreign trainees in southern Brandenburg. It usually takes six to twelve months from contract offer to start.",
+    "summary": [
+     "At the end of November, 174 trainees with foreign citizenship were learning in member companies of the Cottbus Chamber of Industry and Commerce (IHK), compared with 177 in 2025 and 167 in 2024. Their countries of origin include Vietnam, Ukraine, Syria and Mongolia. Kitchen, restaurant and hotel occupations and warehouse logistics are particularly popular.",
+     "According to the chamber, six to twelve months usually pass between the first contract offer and the start of training. It sees the interplay of several authorities as the biggest hurdle, and official appointments can also take a long time. A service centre launched in May has supported eleven companies so far and is currently looking after twelve trainees."
+    ],
+    "relevance": "Employers who want trainees from abroad to start in late summer 2027 should begin selection and contracts now. The exact time needed depends on the country of origin and the authority."
+   }
+  },
+  {
+   "id": "2026-12-29-iab-zuwanderungsmonitor-november",
+   "published": "2026-12-29",
+   "source_date": "2026-12-02",
+   "category": "Arbeitsmarkt",
+   "title": "IAB: Ohne ausländische Beschäftigte wäre der Rückgang fast doppelt so groß",
+   "teaser": "Die Zahl ausländischer Beschäftigter stieg im September binnen eines Jahres um rund 170.000. Insgesamt sank die Beschäftigung um rund 180.000.",
+   "summary": [
+    "Im September 2026 arbeiteten rund 6,77 Millionen Menschen mit ausländischer Staatsangehörigkeit in Deutschland, 2,6 Prozent mehr als ein Jahr zuvor. Das zeigt der Zuwanderungsmonitor des Instituts für Arbeitsmarkt- und Berufsforschung (IAB). Die Beschäftigung insgesamt ging im selben Zeitraum zurück. Ohne den ausländischen Teil läge das Minus rechnerisch bei rund 350.000.",
+    "Bei Beschäftigten aus der EU gab es ein Minus von rund 44.000. Zuwächse meldet das IAB unter anderem bei Menschen aus der Ukraine und aus Asylherkunftsländern. Die Arbeitslosenquote der ausländischen Bevölkerung sank auf 14,2 Prozent, liegt aber weiter deutlich über dem Gesamtwert von 7,5 Prozent. Die jüngsten Beschäftigungsdaten sind vorläufig."
+   ],
+   "relevance": "Aus der EU kommen weniger Arbeitskräfte nach. Betriebe, die dort bisher Personal gefunden haben, sollten auch Wege aus Drittstaaten prüfen und dafür Zeit für Visum und Anerkennung einplanen.",
+   "source_name": "IAB-Zuwanderungsmonitor",
+   "source_url": "https://doku.iab.de/arbeitsmarktdaten/Zuwanderungsmonitor.pdf",
+   "en": {
+    "title": "IAB: without foreign employees, the fall in employment would be almost twice as large",
+    "teaser": "The number of foreign employees rose by around 170,000 in the year to September. Overall employment fell by around 180,000.",
+    "summary": [
+     "In September 2026, around 6.77 million people with foreign citizenship were employed in Germany, 2.6 per cent more than a year earlier. This is shown by the migration monitor of the Institute for Employment Research (IAB). Overall employment fell over the same period. Without the foreign share, the decline would arithmetically have been around 350,000.",
+     "The number of employees from the EU fell by around 44,000. The IAB reports increases among people from Ukraine and from the main countries of origin of asylum seekers, among others. The unemployment rate of the foreign population fell to 14.2 per cent but remains well above the overall figure of 7.5 per cent. The latest employment data are provisional."
+    ],
+    "relevance": "Fewer workers are coming from the EU. Businesses that have found staff there so far should also look at routes from non-EU countries and allow time for visas and recognition."
+   }
+  },
+  {
+   "id": "2026-12-29-philippinische-botschaft-app",
+   "published": "2026-12-29",
+   "source_date": "2026-11-22",
+   "category": "Philippinen",
+   "title": "Philippinische Botschaft plant ab Januar eine App für Landsleute in Deutschland",
+   "teaser": "Die Botschaft will Filipinos in Deutschland ab Januar 2027 per App leichter informieren und unterstützen. Anerkennung und Sprache bleiben für viele die größten Themen.",
+   "summary": [
+    "Die philippinische Botschaft in Deutschland will im Januar 2027 eine App starten. Sie soll Filipinos hierzulande den Zugang zu Informationen und Hilfe erleichtern. Welche Funktionen sie bietet, ist noch nicht bekannt. Vorgestellt wurde der Plan im November bei einem Treffen in Berlin, zu dem das Migrant Workers Office (MWO) und die Botschaft eingeladen hatten.",
+    "Philippinische Beschäftigte nannten dort Schwierigkeiten bei der Anerkennung ihrer Abschlüsse, Sprachbarrieren und Fragen zur Integration am Arbeitsplatz und zum beruflichen Aufstieg. Eine bessere Vorbereitung auf Sprache und Kultur würde Pflegekräften nach Ansicht einer Teilnehmerstimme helfen."
+   ],
+   "relevance": "Arbeitgeber mit philippinischen Beschäftigten können auf das neue Angebot hinweisen, sobald es verfügbar ist. Im Betrieb helfen feste Ansprechpersonen, Zeit zum Deutschlernen und ein klarer Plan für die Anerkennung.",
+   "source_name": "The Chronicle / The Global Filipino Magazine",
+   "source_url": "https://thechronicle.com.ph/filipino-workers-in-germany-raise-concerns-over-professional-recognition-language-barriers/",
+   "en": {
+    "title": "Philippine Embassy plans app for Filipinos in Germany from January",
+    "teaser": "From January 2027, the embassy wants to make information and support easier to reach for Filipinos in Germany. Recognition and language remain key concerns for many.",
+    "summary": [
+     "The Philippine Embassy in Germany plans to launch an app in January 2027. It is intended to give Filipinos in the country easier access to information and assistance. Its functions are not yet known. The plan was presented in November at a meeting in Berlin hosted by the Migrant Workers Office (MWO) and the embassy.",
+     "Filipino workers there mentioned difficulties with the recognition of their qualifications, language barriers, and questions about workplace integration and career progression. According to one participant, better preparation in language and culture would help nurses."
+    ],
+    "relevance": "Employers with Filipino staff can point them to the new service once it is available. In the workplace, fixed contact persons, time to learn German and a clear plan for recognition all help."
+   }
+  },
   {
    "id": "2026-12-28-ba-ausblick-arbeitsmarkt-2027",
    "published": "2026-12-28",
