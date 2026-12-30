@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-29T06:23:44+01:00",
+ "updated": "2026-12-30T06:23:12+01:00",
  "items": [
+  {
+   "id": "2026-12-30-lkw-fahrer-drittstaaten-eu-rahmen",
+   "published": "2026-12-30",
+   "source_date": "2026-12-10",
+   "category": "Fachkräfteeinwanderung",
+   "title": "Lkw-Fahrer aus Drittstaaten: Branche und Gewerkschaften wollen EU-weite Regeln",
+   "teaser": "Der Transportverband IRU und die Gewerkschaftsföderation ETF fordern gemeinsame europäische Regeln für die Anwerbung von Fahrern aus Nicht-EU-Ländern.",
+   "summary": [
+    "Der internationale Straßentransportverband IRU und die Europäische Transportarbeiter-Föderation ETF haben am 9. Dezember in Brüssel eine gemeinsame Erklärung unterzeichnet. Darin verlangen sie einen europäischen Rahmen für die Anwerbung von Berufskraftfahrern aus Drittstaaten. Er soll den Fahrermangel lindern und für fairen Wettbewerb sorgen.",
+    "Genannt werden vier Punkte: transparente Anwerbung, gemeinsame Ausbildungsstandards, gleiche Löhne, Rechte und Arbeitsbedingungen sowie eine strengere Durchsetzung geltender Vorschriften. Junge Menschen und Frauen für den Beruf zu gewinnen, soll weiter Vorrang haben. Die Erklärung ging an die Vizepräsidentin der EU-Kommission, Roxana Mînzatu. Es handelt sich um eine Forderung, neue Regeln sind damit noch nicht beschlossen."
+   ],
+   "relevance": "Für Transportbetriebe ändert sich vorerst nichts, es gelten die nationalen Vorgaben. Wer Fahrer aus Drittstaaten einstellt, sollte schon jetzt auf nachvollziehbare Anwerbung und gleiche Bezahlung achten.",
+   "source_name": "VerkehrsRundschau",
+   "source_url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/fahrermangel-eu-regeln-fuer-lkw-fahrer-aus-drittstaaten-gefordert-3955368",
+   "en": {
+    "title": "Lorry drivers from non-EU countries: industry and unions want EU-wide rules",
+    "teaser": "The transport association IRU and the union federation ETF are calling for common European rules on recruiting drivers from non-EU countries.",
+    "summary": [
+     "The International Road Transport Union (IRU) and the European Transport Workers' Federation (ETF) signed a joint statement in Brussels on 9 December. In it, they call for a European framework for recruiting professional drivers from non-EU countries. It is intended to ease the driver shortage and ensure fair competition.",
+     "They name four points: transparent recruitment, common training standards, equal pay, rights and working conditions, and stricter enforcement of existing rules. Attracting young people and women to the profession should remain the priority. The statement was handed to European Commission Vice-President Roxana Mînzatu. It is a call for action; no new rules have been adopted yet."
+    ],
+    "relevance": "Nothing changes for haulage companies for now, and national rules continue to apply. Anyone hiring drivers from non-EU countries should already ensure transparent recruitment and equal pay."
+   }
+  },
+  {
+   "id": "2026-12-30-berufskraftfahrer-pruefung-neun-fremdsprachen",
+   "published": "2026-12-30",
+   "source_date": "2026-09-23",
+   "category": "Gesetze",
+   "title": "Berufskraftfahrer: Theorieprüfung ist jetzt in neun Fremdsprachen möglich",
+   "teaser": "Seit August 2026 kann die Prüfung zur beschleunigten Grundqualifikation auch auf Englisch und in acht weiteren Fremdsprachen abgelegt werden.",
+   "summary": [
+    "Seit dem 18. August 2026 gelten neue Regeln für die Qualifikation von Lkw- und Busfahrern. Die Theorieprüfung der beschleunigten Grundqualifikation ist neben Deutsch auch auf Albanisch, Englisch, Hocharabisch, Kroatisch, Polnisch, Rumänisch, Russisch, Türkisch und Ukrainisch möglich. Bei der regulären Grundqualifikation dauert die praktische Prüfung 120 statt 210 Minuten, der Teil zu kritischen Fahrsituationen entfällt.",
+    "Auch beim Führerschein gibt es Erleichterungen. Ukrainische Führerscheine lassen sich ohne Prüfung umschreiben. In den Klassen C und D gilt das auch für Führerscheine aus Albanien, dem Kosovo und Montenegro. Einfacher wird zudem die Anerkennung von Führerscheinen, die bereits in einem anderen EU-Staat umgetauscht wurden."
+   ],
+   "relevance": "Bewerber mit guten Englischkenntnissen können die Theorieprüfung nun leichter angehen. Betriebe sollten vor der Einstellung klären, ob der Führerschein aus dem Herkunftsland umgeschrieben werden kann oder eine neue Prüfung nötig ist.",
+   "source_name": "IHK Regensburg für Oberpfalz / Kelheim",
+   "source_url": "https://www.ihk.de/regensburg/branchen/verkehr/nachrichten-verkehr/neue-regelungen-fuer-die-berufskraftfahrerqualifikation2-7181802",
+   "en": {
+    "title": "Professional drivers: theory test now available in nine foreign languages",
+    "teaser": "Since August 2026, the test for the accelerated basic qualification can also be taken in English and eight other foreign languages.",
+    "summary": [
+     "New rules on the qualification of lorry and bus drivers have applied since 18 August 2026. Besides German, the theory test for the accelerated basic qualification can be taken in Albanian, English, Standard Arabic, Croatian, Polish, Romanian, Russian, Turkish and Ukrainian. For the regular basic qualification, the practical test takes 120 instead of 210 minutes, and the part on critical driving situations has been dropped.",
+     "Driving licence rules have been eased as well. Ukrainian licences can be converted without a test. For classes C and D, this also applies to licences from Albania, Kosovo and Montenegro. It is also becoming easier to have licences recognised that have already been exchanged in another EU country."
+    ],
+    "relevance": "Applicants with good English can now approach the theory test more easily. Before hiring, companies should clarify whether the licence from the country of origin can be converted or whether a new test is needed."
+   }
+  },
+  {
+   "id": "2026-12-30-bibb-auslaendische-azubis-abschluesse",
+   "published": "2026-12-30",
+   "source_date": "2026-11-26",
+   "category": "Erfolgsgeschichten",
+   "title": "33.200 Azubis ohne deutschen Pass schaffen 2025 den Abschluss, 12 Prozent mehr",
+   "teaser": "Immer mehr ausländische Auszubildende beenden ihre duale Ausbildung erfolgreich. In Gastronomieberufen stellen sie die große Mehrheit der neuen Verträge.",
+   "summary": [
+    "Rund 33.200 Auszubildende ohne deutsche Staatsangehörigkeit haben 2025 eine duale Ausbildung erfolgreich beendet. Das sind knapp 12 Prozent mehr als im Vorjahr und rund 49 Prozent mehr als vor zehn Jahren, meldet das Bundesinstitut für Berufsbildung (BIBB). Ihr Anteil an allen Abschlüssen stieg von rund 5,4 Prozent im Jahr 2015 auf rund 9,8 Prozent.",
+    "Neu abgeschlossen wurden rund 82.400 Verträge mit ausländischen Auszubildenden, knapp 18 Prozent mehr als 2024. Bei der Fachkraft für Gastronomie entfallen über 80 Prozent der neuen Verträge auf sie, in weiteren Gastronomieberufen mindestens 70 Prozent. Die Zahl der Verträge mit Auszubildenden aus Vietnam wuchs von rund 890 im Jahr 2020 auf rund 9.600."
+   ],
+   "relevance": "Gerade im Gastgewerbe sichern internationale Auszubildende den Nachwuchs. Sprachförderung und feste Ansprechpersonen im Betrieb können helfen, die Ausbildung erfolgreich abzuschließen.",
+   "source_name": "Bundesinstitut für Berufsbildung (BIBB)",
+   "source_url": "https://www.bibb.de/de/pressemitteilung_231455.php",
+   "en": {
+    "title": "33,200 trainees without a German passport qualified in 2025, up 12 per cent",
+    "teaser": "More and more foreign trainees are completing their dual vocational training. In hospitality occupations they account for the large majority of new contracts.",
+    "summary": [
+     "Around 33,200 trainees without German citizenship successfully completed dual vocational training in 2025. That is almost 12 per cent more than in the previous year and around 49 per cent more than ten years ago, according to the Federal Institute for Vocational Education and Training (BIBB). Their share of all completions rose from around 5.4 per cent in 2015 to around 9.8 per cent.",
+     "Around 82,400 new contracts were signed with foreign trainees, almost 18 per cent more than in 2024. They account for over 80 per cent of new contracts for the hospitality specialist occupation (Fachkraft für Gastronomie) and at least 70 per cent in other restaurant occupations. Contracts with trainees from Vietnam grew from around 890 in 2020 to around 9,600."
+    ],
+    "relevance": "In hospitality in particular, international trainees are securing the next generation of staff. Language support and fixed contact persons in the company can help them complete their training."
+   }
+  },
+  {
+   "id": "2026-12-30-bibb-ausbildungsmarkt-2026-tiefstand",
+   "published": "2026-12-30",
+   "source_date": "2026-12-09",
+   "category": "Arbeitsmarkt",
+   "title": "Ausbildungsmarkt 2026: So wenige neue Verträge wie nie seit der Wiedervereinigung",
+   "teaser": "Nur rund 459.500 neue Ausbildungsverträge wurden 2026 geschlossen, 3,5 Prozent weniger als im Vorjahr. Das Handwerk legt gegen den Trend zu.",
+   "summary": [
+    "Die schwache Wirtschaft trifft auch die Ausbildung. Bis Ende September 2026 wurden rund 459.500 neue duale Ausbildungsverträge geschlossen, 16.600 weniger als im Vorjahr. Laut Bundesinstitut für Berufsbildung (BIBB) ist das der niedrigste Wert seit der Wiedervereinigung. Industrie und Handel verlieren 6,6 Prozent, das Handwerk gewinnt 1,6 Prozent hinzu.",
+    "Die Betriebe boten rund 492.100 Plätze an, 4,9 Prozent weniger als 2025. Davon blieben 9,8 Prozent unbesetzt, erstmals seit 2019 weniger als zehn Prozent. Zugleich suchten 16,8 Prozent der Interessierten zum Stichtag noch einen Platz, der höchste Anteil seit 2009."
+   ],
+   "relevance": "Betriebe haben insgesamt mehr Auswahl als in den Vorjahren, je nach Beruf und Region kann die Suche aber schwierig bleiben. Wer Auszubildende aus dem Ausland gewinnen möchte, sollte früh planen.",
+   "source_name": "Bundesinstitut für Berufsbildung (BIBB)",
+   "source_url": "https://www.bibb.de/de/pressemitteilung_231959.php",
+   "en": {
+    "title": "Training market 2026: fewest new contracts since German reunification",
+    "teaser": "Only around 459,500 new training contracts were signed in 2026, 3.5 per cent fewer than in the previous year. The skilled trades are bucking the trend.",
+    "summary": [
+     "The weak economy is also affecting vocational training. By the end of September 2026, around 459,500 new dual training contracts had been signed, 16,600 fewer than in the previous year. According to the Federal Institute for Vocational Education and Training (BIBB), this is the lowest figure since reunification. Industry and commerce are down 6.6 per cent, while the skilled trades are up 1.6 per cent.",
+     "Companies offered around 492,100 places, 4.9 per cent fewer than in 2025. Of these, 9.8 per cent remained unfilled, the first time since 2019 that the share has been below ten per cent. At the same time, 16.8 per cent of those interested were still looking for a place on the reference date, the highest share since 2009."
+    ],
+    "relevance": "Overall, companies have more choice than in previous years, but recruitment can remain difficult depending on occupation and region. Those wishing to recruit trainees from abroad should plan early."
+   }
+  },
   {
    "id": "2026-12-29-ihk-cottbus-internationale-azubis",
    "published": "2026-12-29",
