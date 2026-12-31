@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-30T06:23:12+01:00",
+ "updated": "2026-12-31T06:23:01+01:00",
  "items": [
+  {
+   "id": "2026-12-31-bgl-lkw-fahrer-fehlen",
+   "published": "2026-12-31",
+   "source_date": "2026-12-29",
+   "category": "Arbeitsmarkt",
+   "title": "Logistikverband: Bis zu 120.000 Lkw-Fahrer fehlen in Deutschland",
+   "teaser": "Der Verband BGL warnt, dass die Lücke jedes Jahr größer wird. Schon jetzt stehen bei vielen Speditionen Lastwagen still, weil das Personal fehlt.",
+   "summary": [
+    "In Deutschland fehlen nach Schätzung des Bundesverbands Güterkraftverkehr Logistik und Entsorgung (BGL) 100.000 bis 120.000 Lkw-Fahrer. Das sagte Vorstandssprecher Dirk Engelhardt der Nachrichtenagentur Reuters. Jedes Jahr gehen demnach 30.000 bis 35.000 Fahrer in Rente, während nur 15.000 bis 20.000 Menschen neu einen Lkw-Führerschein erwerben.",
+    "Viele Betriebe haben dem Verband zufolge Fahrzeuge stillgelegt und lehnen Aufträge ab. Zieht die Konjunktur 2027 an, könnte sich der Engpass verschärfen. Hinzu kommt, dass Fahrer aus dem Ausland eher nach Osteuropa abwandern, weil die Wirtschaft dort stärker wächst."
+   ],
+   "relevance": "Transportbetriebe konkurrieren zunehmend auch mit anderen Ländern um Fahrer. Wer international sucht, sollte Zeit für Führerschein und Berufskraftfahrerqualifikation früh einplanen.",
+   "source_name": "onvista / Reuters",
+   "source_url": "https://www.onvista.de/news/2026/12-29-logistikverband-120-000-lkw-fahrer-fehlen-risiko-fuer-konjunktur-0-20-26597890",
+   "en": {
+    "title": "Logistics association: Germany is short of up to 120,000 lorry drivers",
+    "teaser": "The BGL association warns that the gap is growing every year. Many hauliers already have lorries standing idle because they lack staff.",
+    "summary": [
+     "Germany is short of 100,000 to 120,000 lorry drivers, according to an estimate by the Federal Association of Road Haulage, Logistics and Disposal (BGL). Its executive board spokesman Dirk Engelhardt gave the figure to the news agency Reuters. Each year, 30,000 to 35,000 drivers retire, while only 15,000 to 20,000 people newly obtain a lorry licence.",
+     "According to the association, many companies have taken vehicles off the road and are turning down orders. If the economy picks up in 2027, the shortage could worsen. In addition, foreign drivers tend to move to Eastern Europe because the economy there is growing faster."
+    ],
+    "relevance": "Haulage companies are increasingly competing with other countries for drivers. Anyone recruiting internationally should allow time early on for the driving licence and the professional driver qualification."
+   }
+  },
+  {
+   "id": "2026-12-31-pflege-baden-wuerttemberg-auslaendische-beschaeftigte",
+   "published": "2026-12-31",
+   "source_date": "2026-12-30",
+   "category": "Pflege",
+   "title": "Pflege in Baden-Württemberg: 30 Prozent der Beschäftigten ohne deutschen Pass",
+   "teaser": "Knapp 62.000 Pflegekräfte im Land haben eine ausländische Staatsangehörigkeit, mehr als dreimal so viele wie vor zehn Jahren.",
+   "summary": [
+    "In Baden-Württemberg hatten im Juni 2025 knapp 62.000 sozialversicherungspflichtig Beschäftigte in der Pflege keine deutsche Staatsangehörigkeit. Zehn Jahre zuvor waren es rund 19.000. Ihr Anteil liegt bei 30 Prozent. Das geht aus Zahlen der Regionaldirektion der Bundesagentur für Arbeit hervor, über die Ludwigsburg24 berichtet. Seit 2022 entfiel der gesamte Personalzuwachs auf diese Gruppe.",
+    "Bundesweit stieg der Anteil in zehn Jahren von 7 auf 20 Prozent, das sind etwa 353.000 Menschen. Ein Beispiel aus der Region: Bei den RKH Kliniken bestanden im September und Oktober 2026 zehn internationale Pflegefachkräfte die Kenntnisprüfung und erhalten damit die volle Anerkennung."
+   ],
+   "relevance": "Ohne internationale Kräfte wächst das Pflegepersonal im Land nicht mehr. Einrichtungen sollten die Vorbereitung auf die Kenntnisprüfung von Anfang an fest einplanen.",
+   "source_name": "Ludwigsburg24",
+   "source_url": "https://www.ludwigsburg24.com/ohne-auslaendisches-personal-waechst-die-pflege-in-baden-wuerttenberg-nicht-mehr/",
+   "en": {
+    "title": "Nursing in Baden-Württemberg: 30 per cent of staff have no German passport",
+    "teaser": "Almost 62,000 care workers in the state are foreign nationals, more than three times as many as ten years ago.",
+    "summary": [
+     "In June 2025, almost 62,000 employees subject to social insurance contributions in nursing and care in Baden-Württemberg did not hold German citizenship. Ten years earlier, the figure was around 19,000. Their share is 30 per cent. This is according to figures from the regional directorate of the Federal Employment Agency, reported by Ludwigsburg24. Since 2022, this group has accounted for the entire growth in staff.",
+     "Nationwide, the share rose from 7 to 20 per cent in ten years, or about 353,000 people. One example from the region: at the RKH Kliniken hospital group, ten international nurses passed the knowledge test (Kenntnisprüfung) in September and October 2026 and thus receive full recognition."
+    ],
+    "relevance": "Without international staff, the nursing workforce in the state would no longer be growing. Care providers should firmly plan preparation for the knowledge test from the outset."
+   }
+  },
+  {
+   "id": "2026-12-31-dmw-jahresbilanz-gefaelschte-stellenanzeigen",
+   "published": "2026-12-31",
+   "source_date": "2026-12-30",
+   "category": "Philippinen",
+   "title": "Philippinen: DMW ließ 2026 über 73.000 betrügerische Stellenanzeigen löschen",
+   "teaser": "Das Ministerium für Arbeitsmigration zieht Jahresbilanz: 30 illegale Vermittler geschlossen, mehr digitale Verfahren und sechs neue Auslandsbüros geplant.",
+   "summary": [
+    "Das philippinische Ministerium für Arbeitsmigration (DMW) hat am 30. Dezember seine Jahresbilanz vorgestellt. Zusammen mit Meta und TikTok wurden 73.134 betrügerische Stellenanzeigen für Arbeit im Ausland entfernt. Nach 263 Kontroll- und Überwachungseinsätzen schlossen die Behörden 30 illegale Vermittlungsbetriebe. In sechs Fällen kam es zu Verurteilungen.",
+    "Nach vorläufigen Zahlen bis November gingen rund 1,7 Millionen Filipinos zur Arbeit ins Ausland. Davon wurden 3.923 über staatliche Programme mit sechs Ländern vermittelt, darunter Deutschland. Das Online-System zur Prüfung von Arbeitsverträgen bearbeitete 88.513 Verträge, für Lizenzen gibt es ein neues Online-Portal. 2027 will das DMW sechs weitere Auslandsbüros eröffnen."
+   ],
+   "relevance": "Arbeitgeber sollten nur mit zugelassenen Partnern arbeiten und Stellen über die offiziellen Wege anmelden. Das schützt Bewerber und vermeidet Probleme bei der Ausreise.",
+   "source_name": "Daily Tribune",
+   "source_url": "https://tribune.net.ph/2026/12/30/dmw-boosts-ofw-protection-through-digitalization-regional-leadership",
+   "en": {
+    "title": "Philippines: DMW had more than 73,000 fraudulent job adverts removed in 2026",
+    "teaser": "The Department of Migrant Workers takes stock of the year: 30 illegal recruiters closed, more digital procedures and six new overseas offices planned.",
+    "summary": [
+     "The Philippine Department of Migrant Workers (DMW) presented its year-end review on 30 December. Working with Meta and TikTok, it had 73,134 fraudulent adverts for overseas jobs removed. Following 263 enforcement and surveillance operations, the authorities closed 30 illegal recruitment establishments. There were six convictions.",
+     "According to preliminary figures up to November, around 1.7 million Filipinos went abroad to work. Of these, 3,923 were placed through government programmes with six countries, including Germany. The online system for verifying employment contracts processed 88,513 contracts, and there is a new online portal for licences. The DMW plans to open six more overseas offices in 2027."
+    ],
+    "relevance": "Employers should work only with licensed partners and register vacancies through the official channels. This protects applicants and avoids problems when they leave the country."
+   }
+  },
+  {
+   "id": "2026-12-31-arbeitsagentur-osten-zuwanderung",
+   "published": "2026-12-31",
+   "source_date": "2026-12-25",
+   "category": "Arbeitsmarkt",
+   "title": "Arbeitsagentur: Sachsen-Anhalt und Thüringen brauchen weiter Zuwanderung",
+   "teaser": "Rund 150.000 ausländische Beschäftigte gleichen in beiden Ländern aus, dass immer weniger Deutsche arbeiten. Pflege und Logistik profitieren besonders.",
+   "summary": [
+    "In Sachsen-Anhalt und Thüringen sinkt seit September 2017 die Zahl der sozialversicherungspflichtig beschäftigten Deutschen. Ausgeglichen wird das durch ausländische Beschäftigte: rund 80.000 in Thüringen und rund 70.000 in Sachsen-Anhalt. Sie arbeiten vor allem in Pflege und Logistik, sagt Markus Behrens, Chef der zuständigen Regionaldirektion der Bundesagentur für Arbeit.",
+    "Der Druck dürfte zunehmen. Um 2029 oder 2030 erreicht der geburtenstärkste Jahrgang 1964 das Rentenalter, dann kommt auf zwei Abgänge nur noch ein Neuzugang. Als bewährtes Beispiel gilt ein Anwerbeprogramm für Pflegekräfte aus El Salvador in Wittenberg. Dort ist bereits die fünfte Gruppe angekommen, Thüringen hat das Modell übernommen."
+   ],
+   "relevance": "Die Rentenwelle ist absehbar. Betriebe, die jetzt mit der Anwerbung beginnen, können neue Kräfte einarbeiten, bevor erfahrene Beschäftigte ausscheiden.",
+   "source_name": "Volksstimme / dpa",
+   "source_url": "https://www.volksstimme.de/panorama/arbeitsagentur-osten-weiter-auf-zuwanderung-angewiesen-4379566",
+   "en": {
+    "title": "Employment agency: Saxony-Anhalt and Thuringia still need immigration",
+    "teaser": "Around 150,000 foreign employees in the two states are making up for the falling number of Germans in work. Nursing and logistics benefit in particular.",
+    "summary": [
+     "In Saxony-Anhalt and Thuringia, the number of Germans in jobs subject to social insurance contributions has been falling since September 2017. Foreign employees are making up for this: around 80,000 in Thuringia and around 70,000 in Saxony-Anhalt. They work mainly in nursing and logistics, says Markus Behrens, head of the responsible regional directorate of the Federal Employment Agency.",
+     "The pressure is likely to increase. Around 2029 or 2030, those born in 1964, the year with the most births, will reach retirement age; there will then be only one new entrant for every two leavers. A recruitment programme for nursing staff from El Salvador in Wittenberg is seen as a proven example. The fifth group has already arrived, and Thuringia has adopted the model."
+    ],
+    "relevance": "The wave of retirements is foreseeable. Companies that start recruiting now can train new staff before experienced employees leave."
+   }
+  },
   {
    "id": "2026-12-30-lkw-fahrer-drittstaaten-eu-rahmen",
    "published": "2026-12-30",
