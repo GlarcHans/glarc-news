@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-31T06:23:01+01:00",
+ "updated": "2027-01-01T06:22:56+01:00",
  "items": [
+  {
+   "id": "2027-01-01-agg-reform-bewerberauswahl",
+   "published": "2027-01-01",
+   "source_date": "2026-12-30",
+   "category": "Gesetze",
+   "title": "Gleichbehandlungsgesetz: Abgelehnte Bewerber sollen künftig vier Monate Zeit haben",
+   "teaser": "Der Bundestag hat die AGG-Reform beschlossen, der Bundesrat ist noch am Zug. Auch die Bewerberauswahl per Software wird ausdrücklich erfasst.",
+   "summary": [
+    "Der Bundestag hat am 17. Dezember 2026 eine Reform des Allgemeinen Gleichbehandlungsgesetzes (AGG) beschlossen. Wer sich bei einer Bewerbung benachteiligt sieht, soll Ansprüche künftig vier statt zwei Monate lang schriftlich geltend machen können. Neu geschützt wird, wer familiäre Fürsorge übernimmt. Zudem stellt das Gesetz klar, dass auch automatisierte Auswahlverfahren diskriminieren können. Missbräuchliche Bewerbungen, die nur auf Entschädigung zielen, sollen dagegen leer ausgehen.",
+    "In Kraft ist die Reform noch nicht: Der Bundesrat befasst sich voraussichtlich Ende Januar 2027 damit. Danach soll sie am Tag nach der Verkündung gelten, eine Übergangsfrist ist nicht vorgesehen."
+   ],
+   "relevance": "Arbeitgeber sollten Auswahlkriterien und Absagegründe sauber dokumentieren und länger aufbewahren. Riskant sind Vorgaben wie „Muttersprache Deutsch“; besser ist ein Sprachniveau, das die Stelle wirklich erfordert.",
+   "source_name": "anwalt.de",
+   "source_url": "https://www.anwalt.de/rechtstipps/agg-reform-2027-was-arbeitgeber-beim-ki-recruiting-jetzt-aendern-sollten-296169.html",
+   "en": {
+    "title": "Equal treatment act: rejected applicants set to have four months to claim",
+    "teaser": "The Bundestag has passed the reform of the AGG, but the Bundesrat has yet to consider it. Software-based applicant selection is also expressly covered.",
+    "summary": [
+     "On 17 December 2026, the Bundestag passed a reform of the General Equal Treatment Act (AGG). Anyone who feels disadvantaged in an application process is to have four months instead of two to assert claims in writing. People with family care responsibilities gain new protection. The law also clarifies that automated selection procedures can discriminate. Abusive applications aimed solely at compensation, by contrast, are to be excluded.",
+     "The reform is not yet in force: the Bundesrat is expected to consider it at the end of January 2027. It is then due to apply from the day after promulgation, with no transition period planned."
+    ],
+    "relevance": "Employers should document selection criteria and reasons for rejection carefully and keep them for longer. Requirements such as “native German speaker” are risky; a language level the job genuinely requires is the better choice."
+   }
+  },
+  {
+   "id": "2027-01-01-pflegemindestlohn-juli-2027",
+   "published": "2027-01-01",
+   "source_date": "2026-12-29",
+   "category": "Pflege",
+   "title": "Altenpflege: Mindestlohn für Fachkräfte steigt im Juli 2027 auf 21,58 Euro",
+   "teaser": "Ab 1. Juli 2027 gelten in der Pflege höhere Untergrenzen, gestaffelt nach Qualifikation. Sie liegen deutlich über dem allgemeinen Mindestlohn.",
+   "summary": [
+    "In der Pflegebranche steigen die Mindestlöhne zum 1. Juli 2027. Darauf weist der Unternehmerverband in seinem Überblick zum Jahreswechsel hin. Pflegefachkräfte erhalten dann mindestens 21,58 Euro brutto je Stunde. Für Pflegekräfte mit mindestens einjähriger Ausbildung sind es 18,26 Euro, für Hilfskräfte ohne diese Ausbildung 16,95 Euro.",
+    "Grundlage ist die Siebte Pflegearbeitsbedingungenverordnung. Der allgemeine gesetzliche Mindestlohn beträgt seit dem 1. Januar 2027 14,60 Euro und liegt damit unter allen drei Pflegestufen."
+   ],
+   "relevance": "Einrichtungen sollten die neuen Sätze schon jetzt in Arbeitsverträge und Kalkulation einplanen, wenn internationale Pflegekräfte erst im Laufe des Jahres 2027 starten.",
+   "source_name": "Unternehmerverband",
+   "source_url": "https://www.unternehmerverband.org/news/medieninfos/artikel-uvnews/das-aendert-sich-2027-im-arbeits-und-sozialrecht/",
+   "en": {
+    "title": "Elderly care: minimum wage for qualified staff rises to €21.58 in July 2027",
+    "teaser": "From 1 July 2027, higher pay floors apply in the care sector, graded by qualification. They are well above the general minimum wage.",
+    "summary": [
+     "Minimum wages in the care sector rise on 1 July 2027, as the employers' association Unternehmerverband points out in its new-year overview. Qualified care professionals will then receive at least €21.58 gross per hour. For care workers with at least one year of training the figure is €18.26, and for assistants without such training €16.95.",
+     "The basis is the Seventh Ordinance on Working Conditions in Care. The general statutory minimum wage has been €14.60 since 1 January 2027, which is below all three care rates."
+    ],
+    "relevance": "Care providers should already factor the new rates into employment contracts and budgets if international care staff will only start in the course of 2027."
+   }
+  },
+  {
+   "id": "2027-01-01-philippinen-hiv-richtlinie-ofw",
+   "published": "2027-01-01",
+   "source_date": "2026-12-31",
+   "category": "Philippinen",
+   "title": "Philippinen planen 2027 Regeln gegen HIV-Pflichttests bei Auslandsbewerbern",
+   "teaser": "Eine gemeinsame Verordnung soll Arbeitskräfte mit HIV vor Ausreiseverboten und diskriminierenden Stellenanzeigen schützen. Der Text liegt noch nicht vor.",
+   "summary": [
+    "Die philippinische Regierung will 2027 eine gemeinsame Verwaltungsanordnung zu Arbeitskräften mit HIV im Ausland erlassen. Das kündigte der nationale Aids-Rat PNAC an, berichtet der Philippine Star. Geplant ist, verpflichtende HIV-Tests vor der Ausreise, Arbeitsverbote im Ausland, diskriminierende Stellenanzeigen und Listen betroffener Personen zu beenden.",
+    "Die Umsetzung soll das Arbeitsmigrationsministerium DMW leiten, das auch Beschwerden bearbeiten würde. Vorgesehen sind außerdem vertrauliche Beratung über die Büros für Arbeitsmigranten und Botschaften sowie Hilfe für Rückkehrer. Nach dem Bericht geht es auch um Beschwerden von Menschen, die nicht eingestellt oder an der Ausreise gehindert wurden."
+   ],
+   "relevance": "Arbeitgeber sollten bei der Anwerbung keine HIV-Tests verlangen und Stellenanzeigen ohne Gesundheitsvorgaben formulieren, die die Tätigkeit nicht erfordert. Der endgültige Text bleibt abzuwarten.",
+   "source_name": "The Philippine Star",
+   "source_url": "https://www.philstar.com/headlines/2026/12/31/2580184/philippines-expand-services-ofws-living-hiv",
+   "en": {
+    "title": "Philippines plan 2027 rules against mandatory HIV tests for overseas applicants",
+    "teaser": "A joint order is to protect workers with HIV from bans on working abroad and discriminatory job advertisements. The text is not yet available.",
+    "summary": [
+     "The Philippine government intends to issue a joint administrative order in 2027 on overseas workers with HIV. The Philippine National AIDS Council (PNAC) announced this, the Philippine Star reports. The plan is to end mandatory HIV testing before departure, bans on working abroad, discriminatory job advertisements and lists of those affected.",
+     "The Department of Migrant Workers (DMW) is to lead implementation and would also handle complaints. Confidential counselling through migrant workers' offices and embassies is also planned, as is support for returnees. According to the report, the complaints include those of people who were not hired or were prevented from leaving."
+    ],
+    "relevance": "Employers should not demand HIV tests when recruiting and should word job advertisements without health requirements that the work does not call for. The final text remains to be seen."
+   }
+  },
   {
    "id": "2026-12-31-bgl-lkw-fahrer-fehlen",
    "published": "2026-12-31",
