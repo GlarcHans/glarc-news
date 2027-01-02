@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-01T06:22:56+01:00",
+ "updated": "2027-01-02T06:22:49+01:00",
  "items": [
+  {
+   "id": "2027-01-02-ofw-pass-heimaturlaub",
+   "published": "2027-01-02",
+   "source_date": "2027-01-02",
+   "category": "Philippinen",
+   "title": "Heimaturlaub: Rund 500.000 philippinische Beschäftigte nutzen den digitalen OFW Pass",
+   "teaser": "Wer zum selben Arbeitgeber zurückkehrt, kann die Ausreise per App klären. In Manila öffnet das DMW-Büro im Januar zusätzlich samstags.",
+   "summary": [
+    "Das philippinische Ministerium für Wanderarbeiter (DMW) hat bislang rund 500.000 digitale OFW-Pässe ausgestellt. Der Pass in der App eGovPH ist eine Alternative zur Ausreisebescheinigung OEC. Er richtet sich an Beschäftigte, die nach einem Aufenthalt in der Heimat zum selben Arbeitgeber und ins selbe Land zurückkehren. Er gilt 90 Tage ab Ausstellung und lässt sich erneuern.",
+    "Für Rückkehrer, die persönliche Hilfe brauchen, öffnet das DMW-Büro für den Großraum Manila im Januar 2027 auch an allen fünf Samstagen, jeweils von 7 bis 16 Uhr. Das soll lange Schlangen an den Werktagen vermeiden."
+   ],
+   "relevance": "Arbeitgeber mit philippinischen Beschäftigten sollten vor dem Heimaturlaub an OFW Pass oder OEC erinnern. Fehlt der Nachweis, kann sich die Rückkehr an den Arbeitsplatz verzögern.",
+   "source_name": "The Global Filipino Magazine",
+   "source_url": "https://theglobalfilipinomagazine.com/returning-ofws-can-now-process-their-papers-on-saturdays-in-metro-manila-this-january/",
+   "en": {
+    "title": "Home leave: around 500,000 Filipino workers have used the digital OFW Pass",
+    "teaser": "Workers returning to the same employer can clear their departure by app. In Manila, the DMW office is also opening on Saturdays in January.",
+    "summary": [
+     "The Philippine Department of Migrant Workers (DMW) has issued around 500,000 digital OFW Passes so far. The pass in the eGovPH app is an alternative to the OEC exit clearance. It is aimed at workers who return to the same employer and the same country after a stay at home. It is valid for 90 days from issue and can be renewed.",
+     "For returning workers who need help in person, the DMW office for Metro Manila is also opening on all five Saturdays in January 2027, from 7 a.m. to 4 p.m. This is meant to avoid long queues on weekdays."
+    ],
+    "relevance": "Employers with Filipino staff should remind them about the OFW Pass or OEC before they go on home leave. Without this proof, their return to work may be delayed."
+   }
+  },
+  {
+   "id": "2027-01-02-work-and-stay-nur-plattform",
+   "published": "2027-01-02",
+   "source_date": "2026-12-04",
+   "category": "Fachkräfteeinwanderung",
+   "title": "Work-and-Stay-Agentur: Bund plant nur noch eine gemeinsame Online-Plattform",
+   "teaser": "Die zentrale Behörde für ausländische Fachkräfte kommt vorerst nicht. Die Ausländerbehörden vor Ort bleiben für Aufenthaltstitel zuständig.",
+   "summary": [
+    "Die Bundesregierung hat ihre Pläne für die Work-and-Stay-Agentur verkleinert. Wie die dpa Anfang Dezember berichtete, gab es nur über eine gemeinsame Internetplattform Einigkeit. Zuständigkeiten werden nicht beim Bund gebündelt: Ende Oktober 2026 fiel die Entscheidung, dass weiter die mehr als 500 kommunalen Ausländerbehörden die Aufenthaltstitel nach der Einreise erteilen.",
+    "Auch sonst bleiben mehrere Stellen beteiligt. Das Visum kommt von der Auslandsvertretung oder dem zuständigen Bundesamt, die Bundesagentur für Arbeit stimmt der Beschäftigung zu, und für die Anerkennung von Abschlüssen gibt es über 1.000 Stellen. Kritik kommt unter anderem vom Normenkontrollrat und aus dem Vorstand der Bundesagentur, die eine Chance vertan sehen."
+   ],
+   "relevance": "Arbeitgeber sollten 2027 nicht auf eine zentrale Anlaufstelle warten. Entscheidend bleibt, Anerkennung, Visum und Ausländerbehörde früh und in der richtigen Reihenfolge zu planen.",
+   "source_name": "Produktion / dpa",
+   "source_url": "https://www.produktion.de/wirtschaft/work-and-stay-agentur-verpasste-chance-fuer-industrie/2779050",
+   "en": {
+    "title": "Work-and-Stay Agency: federal government now plans only a shared online platform",
+    "teaser": "The central authority for foreign skilled workers is off the table for now. Local immigration offices remain responsible for residence permits.",
+    "summary": [
+     "The German government has scaled back its plans for the Work-and-Stay Agency. As the news agency dpa reported in early December, agreement was reached only on a shared internet platform. Responsibilities will not be pooled at federal level: at the end of October 2026 it was decided that the more than 500 municipal immigration offices will continue to issue residence permits after arrival.",
+     "Several other bodies also remain involved. The visa comes from the German mission abroad or the responsible federal office, the Federal Employment Agency approves the employment, and there are over 1,000 offices for the recognition of qualifications. Critics include the National Regulatory Control Council and a member of the Federal Employment Agency’s board, who see a missed opportunity."
+    ],
+    "relevance": "Employers should not wait for a central point of contact in 2027. What matters is still planning recognition, visa and immigration office early and in the right order."
+   }
+  },
+  {
+   "id": "2027-01-02-nrw-gastgewerbe-tarif",
+   "published": "2027-01-02",
+   "source_date": "2026-09-25",
+   "category": "Gastronomie",
+   "title": "Gastgewerbe in NRW: Tariflöhne sind zum 1. Januar 2027 um 2,6 Prozent gestiegen",
+   "teaser": "Für rund 425.000 Beschäftigte gilt die zweite Tarifstufe. Ungelernte Neueinsteiger erhalten jetzt 14,77 Euro pro Stunde.",
+   "summary": [
+    "Im Hotel- und Gaststättengewerbe in Nordrhein-Westfalen gilt seit Jahresbeginn die zweite Stufe des Tarifabschlusses vom September 2026. Nach einem Plus von 2,2 Prozent im Oktober steigen die Löhne nun um weitere 2,6 Prozent. Zum 1. Januar 2028 folgen nochmals 2,2 Prozent. Die Branche zählt im Land rund 425.000 Beschäftigte.",
+    "Ungelernte mit weniger als zwölf Monaten Betriebszugehörigkeit waren von der ersten Stufe ausgenommen. Für sie steigt der Einstiegslohn jetzt von 14,40 auf 14,77 Euro. Auszubildende bekommen ab 1. August 2027 weitere 20 Euro im Monat, im dritten Jahr sind es dann 1.440 Euro."
+   ],
+   "relevance": "Betriebe in NRW, die Köche, Servicekräfte oder Azubis aus dem Ausland einstellen, sollten die Gehaltsangaben in Arbeitsverträgen und Visumunterlagen mit den neuen Tarifwerten abgleichen.",
+   "source_name": "dashotellerie.com",
+   "source_url": "https://dashotellerie.com/markt-betrieb/nrw-gastgewerbe-tarifabschluss-lohnerhoehung-2026-2028/",
+   "en": {
+    "title": "Hospitality in NRW: collectively agreed wages rose by 2.6 per cent on 1 January 2027",
+    "teaser": "The second stage of the pay deal applies to around 425,000 employees. Unskilled new starters now receive €14.77 per hour.",
+    "summary": [
+     "In the hotel and restaurant sector in North Rhine-Westphalia, the second stage of the pay agreement from September 2026 has applied since the start of the year. After an increase of 2.2 per cent in October, wages are now rising by a further 2.6 per cent. Another 2.2 per cent will follow on 1 January 2028. The sector has around 425,000 employees in the state.",
+     "Unskilled workers with less than twelve months at their company were excluded from the first stage. Their entry wage now rises from €14.40 to €14.77. Trainees will receive a further €20 a month from 1 August 2027, which brings pay in the third year to €1,440."
+    ],
+    "relevance": "Businesses in NRW that hire chefs, service staff or trainees from abroad should check the pay stated in employment contracts and visa documents against the new collectively agreed rates."
+   }
+  },
   {
    "id": "2027-01-01-agg-reform-bewerberauswahl",
    "published": "2027-01-01",
